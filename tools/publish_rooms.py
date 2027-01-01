@@ -10,7 +10,7 @@ work = pathlib.Path(tempfile.mkdtemp()) / "site"
 run("gh", "repo", "clone", REPO, str(work))
 for old in work.iterdir():
     if old.name != ".git": shutil.rmtree(old) if old.is_dir() else old.unlink()
-shutil.copytree(root, work, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".git", "tests", "tools", "docs", "bank", "__pycache__", "sw.js"))
+shutil.copytree(root, work, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".git", "tests", "tools", "docs", "bank", "text", "__pycache__", "sw.js"))
 (work / ".nojekyll").write_text("")
 files = sorted(p for p in work.rglob("*") if p.is_file() and ".git" not in p.parts and p.suffix != ".md" and p.name not in (".nojekyll", "database.rules.json"))
 stamp = hashlib.sha1(b"".join(p.read_bytes() for p in files)).hexdigest()[:10]
