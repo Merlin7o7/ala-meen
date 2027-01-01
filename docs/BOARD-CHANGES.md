@@ -3,7 +3,7 @@
 ## Learning it
 - Rounds 1–2: steps, the secret choice, الدلّة. Round 3 adds sponsoring. Metro and items appear after the story twist.
 - Each new rule is shown once, the first time it matters: one sentence and one example.
-- 4 items only: درع (blocks the next ساهر, by itself), قهوة (+2 steps), مغناطيس (pulls الدلّة 2 tiles closer to you), واسطة (jump to the tile next door).
+- 4 items only: درع (blocks the next ساهر, by itself), قهوة (+2 steps), مغناطيس (pulls الدلّة 2 tiles closer to you), واسطة (reach الدلّة and pay half).
 - Short nights: no metro, no items.
 - **At most 2 prompts per player per turn:** the secret choice, then one more (buy, sponsor, metro, or your part in the event). Using an item *is* your choice for that turn.
 
@@ -55,3 +55,11 @@
 | البائع | talk |
 | سؤال خاطف | buzzer, say it aloud |
 | مين فينا؟ | vote, then defend yourself |
+
+## Added while building (from simulating the balance)
+- **واسطة** is different from what I planned: if you reach الدلّة that turn, you get it at half price.
+- **غامر** now costs 60 fuel. Without a price it was the best pick. **وفّر** pays 120 (was 80).
+- Catch-up: the bottom half gets 80 each round and last place 200. The leader pays 200 more for a دلّة (once they own one) and 1.5× for landmarks and the metro. Last place pays 150 less.
+- At the twist برهوم also "borrows" one دلّة from a clear leader (2 or more, and ahead of second).
+- Finale: the first دلّة goes to the best bid over برهوم. The second is one the leader cannot take.
+- The quick game that decides steps is **a stand-in**: one easy question on the phones, fastest correct answer moves most. Answering it is not counted in the 2 decisions; buzzers are not either.

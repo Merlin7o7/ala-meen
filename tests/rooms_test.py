@@ -28,7 +28,7 @@ with sync_playwright() as p:
     tv.evaluate("localStorage.clear()"); tv.reload()
     def press(text): tv.locator("#screen .act button", has_text=text).first.click(timeout=15000)
     def shot(g, n): g.wait_for_timeout(700); g.screenshot(path=OUT / f"{n}.png")
-    press("العبوا بالجوالات"); tv.locator(".code").wait_for()
+    press("مين الأطرش"); tv.locator(".code").wait_for()
     code = tv.locator(".code").inner_text(); shot(tv, "01_lobby_empty")
     SIZES = [(390, 844), (360, 800), (430, 932), (375, 667)]
     def phone(i, names):
@@ -116,7 +116,7 @@ with sync_playwright() as p:
     press("اللي بعده")
     # the TV itself is refreshed in the middle of round 3
     tv.locator("#screen.waitscreen #chips").wait_for(timeout=30000)
-    before = scores(); tv.reload(); press("العبوا بالجوالات"); tv.locator(".code").wait_for(timeout=10000)
+    before = scores(); tv.reload(); press("مين الأطرش"); tv.locator(".code").wait_for(timeout=10000)
     check("TV refresh keeps the code", tv.locator(".code").inner_text() == code); check("TV refresh keeps scores", scores() == before)
     first = tv.locator("#chips .pchip").count(); tv.wait_for_timeout(3000); now = tv.locator("#chips .pchip").count()
     notes.append(f"after TV refresh: {first} players at once, {now} three seconds later"); check("players still there", now == N)
