@@ -542,3 +542,45 @@ button.name.t0{box-shadow:inset 0 -14px 0 #ffc933,0 8px 0 var(--ink)}button.name
 .guesses li{background:rgba(14,8,30,.9);border:5px solid var(--cream);border-radius:22px;padding:6px 34px;text-align:center;font:400 46px/1.3 Lalezar,Plex}
 .guesses li span{display:block;font-size:66px}.guesses li.win{background:var(--gold);color:var(--ink);border-color:var(--ink)}
 #rotate p{font:400 24px/1.7 Plex;margin:28px auto 0;max-width:320px;background:#2a1e4a;border-radius:18px;padding:14px 18px}
+
+/* ---------- phone rooms ---------- */
+#stage:has(#screen.lobbyscreen,#screen.waitscreen,#screen.slide) #bar{display:none}
+#screen.lobbyscreen,#screen.waitscreen,#screen.slide{gap:18px;bottom:0;padding:20px 130px}
+.lobby{display:flex;gap:70px;align-items:center}.lobby .qr{background:#fff;border-radius:30px;padding:14px;width:470px;height:470px}.lobby .qr svg{display:block;width:100%;height:100%}
+.code{font:400 190px/1.15 Lalezar;letter-spacing:22px;color:var(--gold);text-shadow:0 10px 0 var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:1650px}
+.pchip{display:flex;align-items:center;gap:10px;background:rgba(14,8,30,.9);border:5px solid #6b5bb5;border-radius:22px;padding:2px 26px 2px 14px;font:400 42px Lalezar}
+.pchip .hero{width:52px;height:76px}.pchip b{font-weight:400}.pchip.done{background:var(--green);color:var(--ink);border-color:var(--ink)}.pchip.off{opacity:.4}
+p.small{font-size:32px;opacity:.75}
+#peopleBtn{position:absolute;bottom:30px;right:20px;z-index:8;width:150px;border-radius:22px;border:4px solid var(--cream);background:rgba(18,10,38,.95);color:var(--cream);font:400 40px Lalezar;padding:0}
+#peopleBtn small{display:block;font-size:30px;letter-spacing:3px}
+#people{position:absolute;inset:0;z-index:20;background:rgba(8,4,18,.92);display:grid;place-items:center}
+#people>div{display:flex;flex-direction:column;gap:14px;align-items:center;max-height:1000px}
+#people .list{display:grid;grid-template-columns:repeat(2,780px);gap:8px 30px;overflow:auto}
+#people p{display:flex;gap:16px;align-items:center;font-size:36px}#people p b{flex:1;text-align:right}
+#people button{font:400 32px Lalezar;border-radius:14px;border:0;padding:2px 24px;background:var(--cream);color:var(--ink)}
+.phones{display:flex;gap:40px}
+.phone{width:270px;height:430px;border:14px solid var(--ink);border-radius:46px;background:var(--cream);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;animation:pop .6s both}
+.phone:nth-child(2){animation-delay:.3s}.phone:nth-child(3){animation-delay:.6s}.phone:nth-child(4){animation-delay:.9s}
+.phone p{font:400 46px/1.4 Lalezar;text-shadow:none;color:var(--ink)}.phone.odd{background:var(--gold);transform:rotate(5deg)}
+ol.big{list-style:none;display:flex;flex-direction:column;gap:10px}
+ol.big li{font:400 54px/1.35 Lalezar;background:rgba(14,8,30,.9);border-radius:20px;padding:4px 44px;animation:pop .5s both}
+ol.big li:nth-child(2){animation-delay:.25s}ol.big li:nth-child(3){animation-delay:.5s}ol.big li:nth-child(4){animation-delay:.75s}ol.big li:nth-child(5){animation-delay:1s}ol.big li:nth-child(6){animation-delay:1.25s}
+.roles{display:grid;grid-template-columns:repeat(3,520px);gap:26px}.roles.two{grid-template-columns:repeat(2,700px)}
+.roles>div{background:var(--cream);color:var(--ink);border:7px solid var(--ink);border-radius:30px;padding:20px 26px}
+.roles b{font:400 52px Lalezar}.roles p{font-size:38px;color:var(--ink);text-shadow:none}.roles em{display:block;font:400 130px/1.3 Lalezar;font-style:normal}
+.slide>p{max-width:1500px}
+.dots i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#6b5bb5;margin:0 7px}.dots i.on{background:var(--gold)}
+.answers{display:grid;grid-template-columns:repeat(3,520px);gap:16px}.answers.mid{grid-template-columns:repeat(4,400px)}.answers.many{grid-template-columns:repeat(5,320px);gap:10px}
+.answers>div{background:var(--cream);color:var(--ink);border:6px solid var(--ink);border-radius:24px;padding:4px 10px;animation:pop .45s both;animation-delay:var(--d,0s)}
+.answers span{display:block;font-size:34px}.answers b{display:block;font:400 62px/1.35 Lalezar;overflow-wrap:anywhere}
+.answers.many span{font-size:26px}.answers.many b{font-size:40px}
+.answers.ex{grid-template-columns:repeat(4,330px)}.answers .odd{background:var(--gold)}
+.tally{display:flex;flex-direction:column;gap:8px}
+.tally div{display:grid;grid-template-columns:320px 600px 90px;align-items:center;gap:18px;font:400 44px Lalezar}
+.tally i{height:34px;border-radius:12px;background:var(--cream);width:calc(min(var(--n),19) * 31px);transform-origin:right;animation:grow 1s both}@keyframes grow{from{transform:scaleX(0)}}
+.tally .deaf i{background:var(--gold)}.tally .deaf b{color:var(--gold)}
+.ranks{list-style:none;display:grid;gap:8px;grid-template-columns:1100px}.ranks.two{grid-template-columns:repeat(2,820px);gap:4px 20px}
+.ranks li{display:flex;align-items:center;gap:18px;background:rgba(14,8,30,.9);border-radius:18px;padding:0 26px;font:400 44px Lalezar}
+.ranks .hero{width:46px;height:68px}.ranks i{font-style:normal;font-size:32px;color:var(--green);margin-inline-start:auto}.ranks span{min-width:130px;text-align:left;color:var(--gold)}
+.ranks.two li{font-size:34px}.ranks.two .hero{width:38px;height:54px}.ranks.two i{font-size:24px}

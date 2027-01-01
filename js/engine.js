@@ -10,8 +10,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;"
 
 /* ---------- storage (the show still runs without it) ---------- */
 const store = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem("alameen." + k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("alameen." + k, JSON.stringify(v)); } catch {} },
+  get(k, d) { try { return JSON.parse(localStorage.getItem("alameen.rooms." + k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("alameen.rooms." + k, JSON.stringify(v)); } catch {} },
 };
 let used = store.get("used", {});
 /** n items from a list, never repeating until the list is used up, across nights. */
