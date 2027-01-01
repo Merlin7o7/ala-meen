@@ -1,0 +1,1905 @@
+[
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 100,
+  "q": "«كابتن ماجد» يلعب أي رياضة؟",
+  "answer": "كرة القدم",
+  "why": "answer is obvious from the title"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أنمي الطفولة",
+  "was": 100,
+  "now": 100,
+  "q": "في «دراغون بول»، كم كرة لازم تجمع عشان يطلع التنين؟",
+  "answer": "7",
+  "newq": "صح ولا غلط: في «دراغون بول» تكفيك خمس كرات عشان يطلع التنين.",
+  "newanswer": "غلط، لازم سبع",
+  "why": "turned into true/false"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 100,
+  "q": "«بيبليد» لعبة تلعبها بإيش؟",
+  "answer": "البلابل",
+  "why": "answer is obvious from the title"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 100,
+  "q": "«سلام دانك» عن أي رياضة؟",
+  "answer": "كرة السلة",
+  "why": "answer is obvious from the title"
+ },
+ {
+  "kind": "moved",
+  "cat": "أنمي الطفولة",
+  "was": 200,
+  "now": 300,
+  "q": "في «ديجيمون»، وش اسم رفيق «تاي»؟",
+  "answer": "أغومون",
+  "newq": "في «ديجيمون»، وش اسم رفيق «تاي»؟",
+  "newanswer": "أغومون",
+  "why": "harder than it was rated"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أنمي الطفولة",
+  "was": 200,
+  "now": 200,
+  "q": "في «القناص»، وش يدور «غون»؟",
+  "answer": "أبوه",
+  "newq": "صح ولا غلط: «غون» طلع يدوّر على أمه.",
+  "newanswer": "غلط، يدوّر على أبوه",
+  "why": "turned into true/false"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أنمي الطفولة",
+  "was": 200,
+  "now": 200,
+  "q": "في «بوكيمون»، وش البوكيمون اللي ينام ويسدّ الطريق؟",
+  "answer": "سنورلاكس",
+  "newq": "مين أنا؟ بوكيمون ما ورايه إلا النوم، وأسدّ الطريق على الناس.",
+  "newanswer": "سنورلاكس",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أنمي الطفولة",
+  "was": 200,
+  "now": 200,
+  "q": "في «توم وجيري»… لا، في «ماوكلي»، مين الدب اللي يعلمه قانون الغابة؟",
+  "answer": "بالو",
+  "newq": "في «ماوكلي»، مين الدب اللي يعلّمه قانون الغابة؟",
+  "newanswer": "بالو",
+  "why": "broken wording fixed"
+ },
+ {
+  "kind": "moved",
+  "cat": "أنمي الطفولة",
+  "was": 300,
+  "now": 100,
+  "q": "في «دراغون بول»، غوكو من أي جنس فضائي؟",
+  "answer": "السايان",
+  "newq": "في «دراغون بول»، غوكو من أي جنس فضائي؟",
+  "newanswer": "السايان",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 300,
+  "q": "«مازنجر» مين مؤلفه، وهو نفسه مؤلف غرندايزر؟ اسمه:",
+  "answer": "غو ناغاي",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 300,
+  "q": "«عدنان ولينا» من إخراج مين؟ صار بعدين من أشهر مخرجي العالم",
+  "answer": "هاياو ميازاكي",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "moved",
+  "cat": "أنمي الطفولة",
+  "was": 300,
+  "now": 200,
+  "q": "في «كونان»، وش اسم المنظمة اللي أعطته السم؟",
+  "answer": "العصابة السوداء",
+  "newq": "في «كونان»، وش اسم المنظمة اللي أعطته السم؟",
+  "newanswer": "العصابة السوداء",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أنمي الطفولة",
+  "was": 300,
+  "now": 100,
+  "q": "«النمر المقنع» يلعب أي رياضة؟",
+  "answer": "المصارعة",
+  "newq": "«النمر المقنع» يلعب أي رياضة؟",
+  "newanswer": "المصارعة",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 300,
+  "q": "«غرندايزر» أصله من أي كوكب؟",
+  "answer": "فليد",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "now": 500,
+  "q": "«كابتن ماجد» بالياباني اسمه؟",
+  "answer": "تسوباسا",
+  "newq": "«ماجد» اسمه بالياباني «تسوباسا»، ومو صدفة إن المؤلف اختار له هالاسم. وش معناه؟",
+  "newanswer": "أجنحة",
+  "why": "same fact asked as a clever connection; harder than it was rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "مين رسّام ومؤلف «دراغون بول»؟",
+  "answer": "أكيرا تورياما",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "مين مؤلف «المحقق كونان»؟",
+  "answer": "غوشو أوياما",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "«القناص» و«يو يو هاكوشو» نفس المؤلف، مين؟",
+  "answer": "يوشيهيرو توغاشي",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "«عدنان ولينا» قصته بعد حرب دمرت العالم بأسلحة؟",
+  "answer": "مغناطيسية",
+  "why": "academic rather than clever; عدنان already has two"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "في «بوكيمون»، وش اسم بلدة آش اللي طلع منها؟",
+  "answer": "باليت",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "في «غرندايزر»، الأشرار جايين من إمبراطورية؟",
+  "answer": "فيغا",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 400,
+  "q": "أنمي «هايدي» من اللي اشتغلوا عليه قبل ما يأسسون استوديو «جيبلي»؟ أخرجه:",
+  "answer": "إيساو تاكاهاتا",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "«مغامرات عدنان» مأخوذ من رواية أمريكية اسمها؟",
+  "answer": "المدّ العظيم",
+  "why": "academic rather than clever; عدنان already has two"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "«غرندايزر» في الأنمي يطلع من قاعدة تحت قيادة دكتور، وش اسمه بالياباني؟",
+  "answer": "أومون",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "«تسوباسا» (ماجد) انتقل يلعب في أي دولة عشان يصير محترف؟",
+  "answer": "البرازيل",
+  "why": "two possible answers (Brazil or Spain)"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "لقب «إيدوغاوا» اللي اختاره كونان مأخوذ من كاتب ياباني، مين؟",
+  "answer": "رانبو",
+  "why": "asks for an author's name: not clever"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "قصة «سالي» من رواية «الأميرة الصغيرة»، كاتبتها؟",
+  "answer": "فرانسيس هودجسون برنيت",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "رواية «هايدي» الأصلية كتبتها سويسرية اسمها؟",
+  "answer": "يوهانا شبيري",
+  "why": "too many author/creator questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "قبل ما يصير بيكاتشو تميمة السلسلة، بوكيمون بدت كإيش؟",
+  "answer": "لعبة فيديو",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أنمي الطفولة",
+  "was": 500,
+  "q": "في «بوكيمون»، مين مبتكر السلسلة؟",
+  "answer": "ساتوشي تاجيري",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أساطير الكرة",
+  "was": 100,
+  "now": 100,
+  "q": "أسطورة البرازيل اللي فاز بكأس العالم ثلاث مرات؟",
+  "answer": "بيليه",
+  "newq": "مين أنا؟ أنا اللاعب الوحيد اللي أخذ كأس العالم ثلاث مرات.",
+  "newanswer": "بيليه",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "أساطير الكرة",
+  "was": 100,
+  "now": 200,
+  "q": "مدافع أو لاعب… مين صاحب «يد الله» في 1986؟",
+  "answer": "مارادونا",
+  "newq": "صح ولا غلط: هدف «يد الله» سنة 1986 سجله بيليه.",
+  "newanswer": "غلط، سجله مارادونا",
+  "why": "broken wording fixed, now true/false; harder than it was rated"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أساطير الكرة",
+  "was": 100,
+  "now": 100,
+  "q": "«الفرعون المصري» في ليفربول؟",
+  "answer": "محمد صلاح",
+  "newq": "مين أنا؟ مصري، وجمهور ليفربول يغني لي «الملك المصري».",
+  "newanswer": "محمد صلاح",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 100,
+  "q": "الساحر البرازيلي صاحب الابتسامة والمهارات في برشلونة؟",
+  "answer": "رونالدينيو",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 200,
+  "now": 100,
+  "q": "مين سجل الهدف المشهور ضد بلجيكا 1994 من نص الملعب تقريبًا؟",
+  "answer": "سعيد العويران",
+  "newq": "مين سجل الهدف المشهور ضد بلجيكا 1994 من نص الملعب تقريبًا؟",
+  "newanswer": "سعيد العويران",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أساطير الكرة",
+  "was": 200,
+  "now": 200,
+  "q": "البرازيلي الملقب «الظاهرة»؟",
+  "answer": "رونالدو نازاريو",
+  "newq": "مين أنا؟ مهاجم برازيلي، لقبي «الظاهرة».",
+  "newanswer": "رونالدو نازاريو",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 200,
+  "q": "مهاجم أرسنال الفرنسي وهدافهم التاريخي؟",
+  "answer": "تيري هنري",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 200,
+  "q": "حارس إيطاليا اللي فاز بمونديال 2006 ولعب سنين طويلة في يوفنتوس؟",
+  "answer": "بوفون",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 200,
+  "now": 300,
+  "q": "وش لقب هذا الأسطورة الألماني اللي بالصورة؟",
+  "answer": "القيصر",
+  "newq": "وش لقب هذا الأسطورة الألماني اللي بالصورة؟",
+  "newanswer": "القيصر",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 200,
+  "q": "المشهور بالركلات الحرة المقوسة، إنجليزي ولعب لمانشستر وريال مدريد؟",
+  "answer": "بيكهام",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أساطير الكرة",
+  "was": 300,
+  "now": 300,
+  "q": "«الملك» لقب أي أسطورة لمانشستر يونايتد فرنسي؟",
+  "answer": "كانتونا",
+  "newq": "مين أنا؟ فرنسي، ياقة قميصي دايم مرفوعة، وجمهور مانشستر يناديني «الملك».",
+  "newanswer": "كانتونا",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 300,
+  "now": 200,
+  "q": "مين لعب كل مسيرته مع روما ولقّبوه «ملك روما»؟",
+  "answer": "توتي",
+  "newq": "مين لعب كل مسيرته مع روما ولقّبوه «ملك روما»؟",
+  "newanswer": "توتي",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 300,
+  "now": 200,
+  "q": "أي حارس سعودي لعب أكثر من 150 مباراة دولية؟",
+  "answer": "محمد الدعيع",
+  "newq": "أي حارس سعودي لعب أكثر من 150 مباراة دولية؟",
+  "newanswer": "محمد الدعيع",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 300,
+  "q": "أي مهاجم ألماني لقبه «دير بومبر»؟",
+  "answer": "غيرد مولر",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 300,
+  "now": 400,
+  "q": "«الفهد الأسود» أو «اللؤلؤة السوداء» البرتغالي القديم من موزمبيق؟",
+  "answer": "أوزيبيو",
+  "newq": "«الفهد الأسود» أو «اللؤلؤة السوداء» البرتغالي القديم من موزمبيق؟",
+  "newanswer": "أوزيبيو",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "now": 300,
+  "q": "الهنغاري اللي سمّوا باسمه جائزة أجمل هدف؟",
+  "answer": "بوشكاش",
+  "newq": "الهنغاري اللي سمّوا باسمه جائزة أجمل هدف؟",
+  "newanswer": "بوشكاش",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "q": "مين أول لاعب آسيوي أو سعودي… من أول سعودي يحترف في الدوري الإنجليزي؟",
+  "answer": "سامي الجابر",
+  "why": "scope was wrong: he played below the Premier League"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "now": 400,
+  "q": "أسطورة ريال مدريد الأرجنتيني في الخمسينات، لقبه «السهم الأشقر»؟",
+  "answer": "دي ستيفانو",
+  "newq": "مين أنا؟ أرجنتيني، لعبت لمنتخب إسبانيا، ولقبي «السهم الأشقر».",
+  "newanswer": "دي ستيفانو",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "now": 200,
+  "q": "المدافع الإيطالي اللي قضى كل مسيرته في ميلان وقائده؟",
+  "answer": "مالديني",
+  "newq": "مين أنا؟ مدافع إيطالي، ما لبست غير قميص ميلان، وكنت قائدهم.",
+  "newanswer": "مالديني",
+  "why": "turned into a clue style; easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "now": 200,
+  "q": "البرازيلي صاحب الركلة الحرة «المستحيلة» ضد فرنسا 1997؟",
+  "answer": "روبرتو كارلوس",
+  "newq": "البرازيلي صاحب الركلة الحرة «المستحيلة» ضد فرنسا 1997؟",
+  "newanswer": "روبرتو كارلوس",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "now": 500,
+  "q": "مين أول لاعب في التاريخ ياخذ الكرة الذهبية؟",
+  "answer": "ستانلي ماثيوز",
+  "newq": "مين أول لاعب في التاريخ ياخذ الكرة الذهبية؟",
+  "newanswer": "ستانلي ماثيوز",
+  "why": "harder than it was rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "أساطير الكرة",
+  "was": 400,
+  "q": "قبل الكرة، جورج ويا لعب لأي نادي فرنسي درّبه فيه فينغر؟",
+  "answer": "موناكو",
+  "why": "broken wording; second question about Weah"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 500,
+  "now": 100,
+  "q": "المدرب اللي درّب السعودية في فوزها على الأرجنتين 2022؟",
+  "answer": "هيرفي رينارد",
+  "newq": "المدرب اللي درّب السعودية في فوزها على الأرجنتين 2022؟",
+  "newanswer": "هيرفي رينارد",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "أساطير الكرة",
+  "was": 500,
+  "now": 400,
+  "q": "أول هدف سعودي في تاريخ كأس العالم سجله؟",
+  "answer": "فؤاد أنور",
+  "newq": "صح ولا غلط: أول هدف سعودي بتاريخ كأس العالم سجله سامي الجابر.",
+  "newanswer": "غلط، سجله فؤاد أنور",
+  "why": "now true/false; easier for a Saudi than rated"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "أساطير الكرة",
+  "was": 500,
+  "now": 300,
+  "q": "أي حارس كولومبي مشهور بحركة «العقرب»؟",
+  "answer": "هيغيتا",
+  "newq": "مين أنا؟ حارس كولومبي، صدّيت كرة بكعبي ورجولي طايرة فوق راسي.",
+  "newanswer": "هيغيتا",
+  "why": "turned into a clue style; easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 500,
+  "now": 400,
+  "q": "مين النجم البلغاري اللي تقاسم صدارة هدافي مونديال 1994؟",
+  "answer": "ستويتشكوف",
+  "newq": "مين النجم البلغاري اللي تقاسم صدارة هدافي مونديال 1994؟",
+  "newanswer": "ستويتشكوف",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "أساطير الكرة",
+  "was": 500,
+  "now": 300,
+  "q": "أسطورة الكاميرون اللي سجل في مونديال وعمره 42؟",
+  "answer": "روجيه ميلا",
+  "newq": "أسطورة الكاميرون اللي سجل في مونديال وعمره 42؟",
+  "newanswer": "روجيه ميلا",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "أساطير الكرة",
+  "was": 500,
+  "now": 400,
+  "q": "ثلاثة بس فازوا بالمونديال لاعبين ومدربين: زاغالو وبيكنباور ومين؟",
+  "answer": "ديشامب",
+  "newq": "وش المشترك: زاغالو، وبيكنباور، وديشامب؟",
+  "newanswer": "أخذوا المونديال لاعبين ومدربين",
+  "why": "now a connection question; easier for a Saudi than rated"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "قصص الأنبياء",
+  "was": 100,
+  "now": 100,
+  "q": "أي نبي ابتلعه الحوت؟",
+  "answer": "يونس",
+  "newq": "مين أنا؟ غادرت قومي وأنا مغاضب، وركبت السفينة، وناديت ربي في الظلمات.",
+  "newanswer": "يونس",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "قصص الأنبياء",
+  "was": 100,
+  "now": 100,
+  "q": "أي نبي ألقاه قومه في النار وصارت عليه برد وسلام؟",
+  "answer": "إبراهيم",
+  "newq": "مين أنا؟ رموني قومي في النار، فصارت عليّ برد وسلام.",
+  "newanswer": "إبراهيم",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 100,
+  "q": "أي نبي ألقاه إخوته في البير؟",
+  "answer": "يوسف",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "قصص الأنبياء",
+  "was": 100,
+  "now": 100,
+  "q": "مين النبي اللي كلّمه الله وشقّ له البحر بعصاه؟",
+  "answer": "موسى",
+  "newq": "مين أنا؟ ضربت البحر بعصاي فانفلق.",
+  "newanswer": "موسى",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 100,
+  "q": "أي طير جاب لسليمان خبر مملكة سبأ؟",
+  "answer": "الهدهد",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "قصص الأنبياء",
+  "was": 200,
+  "now": 100,
+  "q": "أي نبي كانت معجزته الناقة؟",
+  "answer": "صالح",
+  "newq": "مين أنا؟ أرسلني الله لثمود، وآيتي ناقة.",
+  "newanswer": "صالح",
+  "why": "turned into a clue style; easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 200,
+  "q": "أي نبي كان يفهم لغة الطير والنمل؟",
+  "answer": "سليمان",
+  "why": "same prophet as two better questions"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 200,
+  "q": "مين بنى قواعد البيت الحرام مع أبيه إبراهيم؟",
+  "answer": "إسماعيل",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "قصص الأنبياء",
+  "was": 200,
+  "now": 100,
+  "q": "أي نبي يُضرب به المثل في الصبر على المرض؟",
+  "answer": "أيوب",
+  "newq": "مين أنا؟ يضرب الناس المثل بصبري على المرض.",
+  "newanswer": "أيوب",
+  "why": "turned into a clue style; easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 200,
+  "q": "على أي جبل استوت سفينة نوح؟",
+  "answer": "الجودي",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 200,
+  "q": "وش الشي اللي أرسله يوسف عشان يرتد بصر أبوه؟",
+  "answer": "قميصه",
+  "why": "would give away the shirt question"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "now": 300,
+  "q": "أي نبي أُرسل إلى أهل مدين وحذّرهم من الغش في الميزان؟",
+  "answer": "شعيب",
+  "newq": "مين أنا؟ أرسلني الله لأهل مدين، ونهيتهم عن الغش في المكيال والميزان.",
+  "newanswer": "شعيب",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "now": 200,
+  "q": "قوم ثمود كانوا ينحتون بيوتهم في الجبال، من نبيهم؟",
+  "answer": "صالح",
+  "newq": "قوم ثمود كانوا ينحتون بيوتهم في الجبال، من نبيهم؟",
+  "newanswer": "صالح",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "now": 200,
+  "q": "أي طير بعثه الله يعلّم ابن آدم كيف يدفن أخاه؟",
+  "answer": "الغراب",
+  "newq": "أي طير بعثه الله يعلّم ابن آدم كيف يدفن أخاه؟",
+  "newanswer": "الغراب",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "now": 200,
+  "q": "مريم عليها السلام، أمرها ربها تهز جذع أي شجرة؟",
+  "answer": "النخلة",
+  "newq": "مريم عليها السلام، أمرها ربها تهز جذع أي شجرة؟",
+  "newanswer": "النخلة",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 400,
+  "now": 300,
+  "q": "وش أنبت الله على يونس لما خرج من بطن الحوت؟",
+  "answer": "شجرة يقطين (قرع)",
+  "newq": "وش أنبت الله على يونس لما خرج من بطن الحوت؟",
+  "newanswer": "شجرة يقطين (قرع)",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "now": 200,
+  "q": "ذو القرنين بنى السد عشان يحمي الناس من مين؟",
+  "answer": "يأجوج ومأجوج",
+  "newq": "ذو القرنين بنى السد عشان يحمي الناس من مين؟",
+  "newanswer": "يأجوج ومأجوج",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 400,
+  "q": "وش الأكل اللي قدّمه إبراهيم لضيوفه من الملائكة؟",
+  "answer": "عجل حنيذ (مشوي)",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "q": "كم سنة لبث نوح في قومه يدعوهم؟",
+  "answer": "950 سنة",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 400,
+  "q": "في رؤيا يوسف، وش اللي شافه يسجد له مع الشمس والقمر؟",
+  "answer": "11 كوكب",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 400,
+  "q": "أي سورة فيها قصة أصحاب الكهف؟",
+  "answer": "الكهف",
+  "why": "giveaway: the name is in the question"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "now": 400,
+  "q": "من هو النبي اللي ذكر القرآن إن اسمه لم يُسمَّ به أحد من قبل؟",
+  "answer": "يحيى",
+  "newq": "من هو النبي اللي ذكر القرآن إن اسمه لم يُسمَّ به أحد من قبل؟",
+  "newanswer": "يحيى",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 400,
+  "q": "كم بقرة سمينة شاف ملك مصر في منامه؟",
+  "answer": "سبع",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 400,
+  "q": "وش أُلقي في اليمّ وهو رضيع داخل تابوت؟",
+  "answer": "موسى",
+  "why": "giveaway and wrong wording (وش for a person)"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "now": 400,
+  "q": "مين قال لإخوته «لا تثريب عليكم اليوم»؟",
+  "answer": "يوسف",
+  "newq": "مين قال لإخوته «لا تثريب عليكم اليوم»؟",
+  "newanswer": "يوسف",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "q": "مين الصحابي الوحيد اللي انذكر اسمه في القرآن؟",
+  "answer": "زيد",
+  "why": "not a story of the prophets (a companion)"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "now": 400,
+  "q": "وين كان موسى لما ناداه ربه وقال له «اخلع نعليك»؟",
+  "answer": "بالوادي المقدس طوى",
+  "newq": "وين كان موسى لما ناداه ربه وقال له «اخلع نعليك»؟",
+  "newanswer": "بالوادي المقدس طوى",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "now": 300,
+  "q": "أصحاب الكهف كم لبثوا في كهفهم حسب الآية؟",
+  "answer": "300 سنة وزادوا تسع",
+  "newq": "أصحاب الكهف كم لبثوا في كهفهم حسب الآية؟",
+  "newanswer": "300 سنة وزادوا تسع",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "now": 200,
+  "q": "وش صنع السامري لقوم موسى وعبدوه؟",
+  "answer": "عجل له خوار",
+  "newq": "وش صنع السامري لقوم موسى وعبدوه؟",
+  "newanswer": "عجل له خوار",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "قصص الأنبياء",
+  "was": 500,
+  "q": "أي نبي قال: «رب إني وهن العظم مني واشتعل الرأس شيباً»؟",
+  "answer": "زكريا",
+  "why": "third question about زكريا"
+ },
+ {
+  "kind": "moved",
+  "cat": "قصص الأنبياء",
+  "was": 300,
+  "now": 200,
+  "q": "مين الغني من قوم موسى اللي خسف الله به وبداره الأرض؟",
+  "answer": "قارون",
+  "newq": "مين الغني من قوم موسى اللي خسف الله به وبداره الأرض؟",
+  "newanswer": "قارون",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "فضاء",
+  "was": 100,
+  "now": 100,
+  "q": "وش أقرب نجم للأرض؟",
+  "answer": "الشمس",
+  "newq": "صح ولا غلط: أقرب نجم لنا هو النجم القطبي.",
+  "newanswer": "غلط، أقرب نجم هو الشمس",
+  "why": "now true/false"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "فضاء",
+  "was": 100,
+  "now": 100,
+  "q": "وش الكوكب اللي حوله حلقات مشهورة؟",
+  "answer": "زحل",
+  "newq": "مين أنا؟ كوكب، وأشهر شي فيني الحلقات اللي حولي.",
+  "newanswer": "زحل",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 100,
+  "q": "ليش نشوف القمر منوّر بالليل؟",
+  "answer": "يعكس نور الشمس",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 100,
+  "q": "مين أول إنسان مشى على القمر؟",
+  "answer": "نيل أرمسترونغ",
+  "why": "third question about the Moon"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "فضاء",
+  "was": 100,
+  "now": 100,
+  "q": "وش اسم المجرة اللي إحنا فيها؟",
+  "answer": "درب التبانة",
+  "newq": "وش اسم المجرة اللي إحنا فيها؟",
+  "newanswer": "درب التبانة",
+  "why": "two names of one galaxy were both choices"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 200,
+  "q": "ليش كوكب المريخ لونه أحمر؟",
+  "answer": "صدأ الحديد",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 200,
+  "now": 100,
+  "q": "مين أول إنسان طلع للفضاء؟",
+  "answer": "يوري غاغارين",
+  "newq": "مين أول إنسان طلع للفضاء؟",
+  "newanswer": "يوري غاغارين",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 200,
+  "q": "أي كوكب أحرّ من غيره في المجموعة الشمسية؟",
+  "answer": "الزهرة",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 200,
+  "q": "وش اسم مسبار الإمارات اللي وصل المريخ؟",
+  "answer": "الأمل",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 200,
+  "now": 300,
+  "q": "البقعة اللي بالصورة عاصفة عمرها مئات السنين، على أي كوكب؟",
+  "answer": "المشتري",
+  "newq": "البقعة اللي بالصورة عاصفة عمرها مئات السنين، على أي كوكب؟",
+  "newanswer": "المشتري",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 300,
+  "now": 200,
+  "q": "أي تلسكوب أطلقوه 2021 عشان يشوف أبعد بالأشعة تحت الحمراء؟",
+  "answer": "جيمس ويب",
+  "newq": "أي تلسكوب أطلقوه 2021 عشان يشوف أبعد بالأشعة تحت الحمراء؟",
+  "newanswer": "جيمس ويب",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 300,
+  "q": "وش أكبر أقمار المجموعة الشمسية؟",
+  "answer": "غانيميد",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "فضاء",
+  "was": 300,
+  "now": 300,
+  "q": "أي كوكب «نايم على جنبه» وهو يدور؟",
+  "answer": "أورانوس",
+  "newq": "مين أنا؟ كوكب أدور حول الشمس وأنا نايم على جنبي.",
+  "newanswer": "أورانوس",
+  "why": "turned into a clue style"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "فضاء",
+  "was": 300,
+  "now": 200,
+  "q": "بلوتو صار يصنفونه وش من 2006؟",
+  "answer": "كوكب قزم",
+  "newq": "صح ولا غلط: بلوتو لا يزال الكوكب التاسع.",
+  "newanswer": "غلط، صار كوكب قزم",
+  "why": "now true/false; easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 300,
+  "now": 200,
+  "q": "وش اسم أول قمر صناعي طلع للفضاء؟",
+  "answer": "سبوتنيك",
+  "newq": "وش اسم أول قمر صناعي طلع للفضاء؟",
+  "newanswer": "سبوتنيك",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 400,
+  "q": "اليوم على أي كوكب أطول من سنته؟",
+  "answer": "الزهرة",
+  "why": "two right answers (Mercury too)"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 400,
+  "now": 300,
+  "q": "هالكرة البرتقالية قمر، وعليه بحيرات ميثان. وش اسمه؟",
+  "answer": "تيتان",
+  "newq": "هالكرة البرتقالية قمر، وعليه بحيرات ميثان. وش اسمه؟",
+  "newanswer": "تيتان",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 400,
+  "now": 200,
+  "q": "وش اسم أول كلبة دارت حول الأرض؟",
+  "answer": "لايكا",
+  "newq": "وش اسم أول كلبة دارت حول الأرض؟",
+  "newanswer": "لايكا",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 400,
+  "now": 200,
+  "q": "النجم لما ينفجر بنهاية عمره بانفجار هائل نسميه؟",
+  "answer": "سوبرنوفا",
+  "newq": "النجم لما ينفجر بنهاية عمره بانفجار هائل نسميه؟",
+  "newanswer": "سوبرنوفا",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 400,
+  "q": "هذا قمر للمشتري، يشكّون إن تحت جليده محيط موية. وش اسمه؟",
+  "answer": "يوروبا",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 500,
+  "q": "أقمار المريخ اثنين، واحد «ديموس» والثاني؟",
+  "answer": "فوبوس",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 500,
+  "now": 400,
+  "q": "أي كوكب كثافته أقل من المويه، يعني نظريًا يطفو؟",
+  "answer": "زحل",
+  "newq": "أي كوكب كثافته أقل من المويه، يعني نظريًا يطفو؟",
+  "newanswer": "زحل",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 500,
+  "q": "آثار أقدام رواد الفضاء على القمر ممكن تبقى ملايين السنين، ليش؟",
+  "answer": "ما فيه هوا يمسحها",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "moved",
+  "cat": "فضاء",
+  "was": 500,
+  "now": 400,
+  "q": "هذا القمر نفسه اللي تعرفونه… ليش شكله غريب بالصورة؟",
+  "answer": "هذا وجهه اللي ما نشوفه من الأرض",
+  "newq": "هذا القمر نفسه اللي تعرفونه… ليش شكله غريب بالصورة؟",
+  "newanswer": "هذا وجهه اللي ما نشوفه من الأرض",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "فضاء",
+  "was": 500,
+  "q": "مين العالم المسلم اللي تحمل فوهة على القمر اسم «الهازن» تكريم له؟",
+  "answer": "ابن الهيثم",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "rewritten+moved",
+  "cat": "فضاء",
+  "was": 500,
+  "now": 300,
+  "q": "«رحلة أبولو» اللي قالوا فيها «هيوستن عندنا مشكلة» رقمها؟",
+  "answer": "13",
+  "newq": "مين أنا؟ رحلة للقمر، اشتهرت بجملة «هيوستن، عندنا مشكلة».",
+  "newanswer": "أبولو 13",
+  "why": "easier than rated; now a clue; easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 100,
+  "now": 200,
+  "q": "أي وادي مشهور يمر من وسط الرياض؟",
+  "answer": "وادي حنيفة",
+  "newq": "أي وادي مشهور يمر من وسط الرياض؟",
+  "newanswer": "وادي حنيفة",
+  "why": "harder than it was rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 100,
+  "q": "وش اسم مطار الرياض الدولي؟",
+  "answer": "مطار الملك خالد",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 100,
+  "q": "الحي التاريخي اللي كان عاصمة الدولة السعودية الأولى، جنب الرياض؟",
+  "answer": "الدرعية",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 200,
+  "now": 100,
+  "q": "وش اسم الحصن اللي بالصورة، اللي بدأت منه رحلة التوحيد؟",
+  "answer": "المصمك",
+  "newq": "وش اسم الحصن اللي بالصورة، اللي بدأت منه رحلة التوحيد؟",
+  "newanswer": "المصمك",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 200,
+  "now": 300,
+  "q": "المدينة الترفيهية الضخمة اللي تنبني جنوب غرب الرياض؟",
+  "answer": "القدية",
+  "newq": "المدينة الترفيهية الضخمة اللي تنبني جنوب غرب الرياض؟",
+  "newanswer": "القدية",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 200,
+  "now": 300,
+  "q": "المنطقة اللي فيها حي الطريف المسجل في اليونسكو؟",
+  "answer": "الدرعية",
+  "newq": "المنطقة اللي فيها حي الطريف المسجل في اليونسكو؟",
+  "newanswer": "الدرعية",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 200,
+  "q": "وش سلسلة الجبال أو الحافة الصخرية المشهورة اللي غرب الرياض؟",
+  "answer": "طويق",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "الرياض",
+  "was": 200,
+  "now": 200,
+  "q": "أكبر جامعة للبنات في الرياض، باسم؟",
+  "answer": "الأميرة نورة",
+  "newq": "الجامعة اللي باسم أخت الملك عبدالعزيز، وكان ينتخي فيها؟",
+  "newanswer": "الأميرة نورة",
+  "why": "harder to guess from the wording"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 200,
+  "q": "«المتحف الوطني السعودي» داخل أي مركز؟",
+  "answer": "مركز الملك عبدالعزيز التاريخي",
+  "why": "plain name question, replaced by a better style"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 300,
+  "now": 100,
+  "q": "الحي اللي فيه السفارات بالرياض نسميه؟",
+  "answer": "الحي الدبلوماسي",
+  "newq": "الحي اللي فيه السفارات بالرياض نسميه؟",
+  "newanswer": "الحي الدبلوماسي",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 300,
+  "q": "مترو الرياض كم خط فيه؟",
+  "answer": "6",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 300,
+  "now": 400,
+  "q": "مين الإمام اللي خلّى الرياض عاصمة للدولة السعودية الثانية؟",
+  "answer": "تركي بن عبدالله",
+  "newq": "مين الإمام اللي خلّى الرياض عاصمة للدولة السعودية الثانية؟",
+  "newanswer": "تركي بن عبدالله",
+  "why": "harder than it was rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 500,
+  "now": 200,
+  "q": "«سوق الزل» في الرياض مشهور بإيش؟",
+  "answer": "الملابس الرجالية التراثية والتحف",
+  "newq": "«سوق الزل» في الرياض مشهور بإيش؟",
+  "newanswer": "الملابس الرجالية التراثية والتحف",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 400,
+  "now": 500,
+  "q": "الرياض قديمًا كان اسمها؟",
+  "answer": "حَجْر اليمامة",
+  "newq": "الرياض قديمًا كان اسمها؟",
+  "newanswer": "حَجْر اليمامة",
+  "why": "harder than it was rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 300,
+  "q": "كلمة «رياض» معناها أصلًا؟",
+  "answer": "جمع روضة، أرض خضرا",
+  "why": "giveaway: the word is in the question"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 400,
+  "now": 200,
+  "q": "برج المملكة تملكه شركة أي أمير؟",
+  "answer": "الوليد بن طلال",
+  "newq": "برج المملكة تملكه شركة أي أمير؟",
+  "newanswer": "الوليد بن طلال",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 400,
+  "q": "أول برج ناطحة سحاب في السعودية انبنى في الرياض، وهو؟",
+  "answer": "الفيصلية",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 400,
+  "q": "قبل الملك عبدالعزيز يسترد الرياض، كانت تحت حكم؟",
+  "answer": "آل رشيد",
+  "why": "far too easy"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 400,
+  "q": "أي قناة أو مشروع أخضر ضخم يوصف بأنه من أكبر حدائق المدن بالعالم، في الرياض؟",
+  "answer": "حديقة الملك سلمان",
+  "why": "same park as another question"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 400,
+  "q": "وش كان اسم أول سور انهدم عشان تتوسع الرياض؟ يعني الرياض قديمًا كانت محاطة بـ",
+  "answer": "سور من طين",
+  "why": "giveaway: wall in the question and the answer"
+ },
+ {
+  "kind": "rewritten",
+  "cat": "الرياض",
+  "was": 400,
+  "now": 400,
+  "q": "منتزه الملك سلمان بالرياض يبنونه على أرض كانت؟",
+  "answer": "قاعدة ومطار قديم",
+  "newq": "أرض حديقة الملك سلمان اليوم، وش كانت قبل؟",
+  "newanswer": "مطار وقاعدة جوية",
+  "why": "clearer wording; the duplicate was removed"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 500,
+  "q": "بوابة الرياض القديمة اللي يسمونها «دروازة»، اسمها؟",
+  "answer": "الثميري",
+  "why": "two right answers (دخنة was also a gate)"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 500,
+  "q": "أول سباقات «فورمولا إي» في السعودية كانت وين؟",
+  "answer": "الدرعية",
+  "why": "third question about الدرعية"
+ },
+ {
+  "kind": "deleted",
+  "cat": "الرياض",
+  "was": 500,
+  "q": "باب المصمك الكبير فيه فتحة صغيرة يدخل منها شخص واحد، وش اسمها؟",
+  "answer": "الخوخة",
+  "why": "same show, person or place more than twice"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 500,
+  "now": 400,
+  "q": "الشاعر الجاهلي الأعشى يرتبط اسمه بأي بلدة صارت حي في الرياض؟",
+  "answer": "منفوحة",
+  "newq": "الشاعر الجاهلي الأعشى يرتبط اسمه بأي بلدة صارت حي في الرياض؟",
+  "newanswer": "منفوحة",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 500,
+  "now": 100,
+  "q": "مهرجان التراث الكبير اللي كان ينظمه الحرس الوطني قرب الرياض؟",
+  "answer": "الجنادرية",
+  "newq": "مهرجان التراث الكبير اللي كان ينظمه الحرس الوطني قرب الرياض؟",
+  "newanswer": "الجنادرية",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 500,
+  "now": 200,
+  "q": "أكبر سباق للخيل في العالم بالجوائز يقام بالرياض، اسمه؟",
+  "answer": "كأس السعودية",
+  "newq": "أكبر سباق للخيل في العالم بالجوائز يقام بالرياض، اسمه؟",
+  "newanswer": "كأس السعودية",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "moved",
+  "cat": "الرياض",
+  "was": 500,
+  "now": 200,
+  "q": "لما استرد الملك عبدالعزيز الرياض، مين كان أميرها من جهة ابن رشيد؟",
+  "answer": "عجلان",
+  "newq": "لما استرد الملك عبدالعزيز الرياض، مين كان أميرها من جهة ابن رشيد؟",
+  "newanswer": "عجلان",
+  "why": "easier for a Saudi than rated"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 100,
+  "newq": "مين أنا؟ جسمي يتمطط، وقبعة القش ما تفارقني.",
+  "newanswer": "لوفي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 300,
+  "newq": "مين أنا؟ أطبخ، وإذا تهاوشت ما أستخدم إلا رجولي عشان ما أخرّب يديني.",
+  "newanswer": "سانجي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 300,
+  "newq": "الوحش المحبوس داخل «ناروتو»، كم ذيل له؟",
+  "newanswer": "9",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 300,
+  "newq": "مين أنا؟ أقعد القرفصاء، وأمشي حافي، وما أشبع من الحلا وأنا أحل القضية.",
+  "newanswer": "إل",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 300,
+  "newq": "ليش «ساكوراغي» دخل فريق السلة أصلًا؟",
+  "newanswer": "عشان يعجب بنت",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 300,
+  "newq": "وش الغريب بينهم: أغومون، غابومون، باتامون، ميوث؟",
+  "newanswer": "ميوث",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "في «سبيستون»، الكوكب المخصص للبنات اسمه؟",
+  "newanswer": "زمردة",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "مين أنا؟ كنت على كرسي متحرك، وجبال صاحبتي خلّتني أوقف على رجولي.",
+  "newanswer": "كلارا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "في «يوغي يو»، «التنين الأبيض ذو العيون الزرقاء» ورقة مين المفضلة؟",
+  "newanswer": "كايبا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "أكمل شعار «ماجد» من القصة: «الكرة هي…»",
+  "newanswer": "صديقتي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "في «مذكرة الموت»، وش الفاكهة اللي «ريوك» مدمن عليها؟",
+  "newanswer": "التفاح",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "رتّب أسوار «هجوم العمالقة» من برّا لداخل:",
+  "newanswer": "ماريا ثم روز ثم سينا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "في «القناص»، «كيلوا» من عيلة شغلتها الموروثة؟",
+  "newanswer": "القتل المأجور",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 400,
+  "newq": "مين أنا؟ أقوى جندي عند البشر، قصير، وما أطيق الغبار.",
+  "newanswer": "ليفاي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "«ريمي» اللي بكّتنا طلعت بنت في نسخة التسعينات. وفي الرواية الأصلية كان؟",
+  "newanswer": "ولد",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "وش المشترك بين «عدنان ولينا» وفيلم «المخطوفة» اللي أخذ أوسكار؟",
+  "newanswer": "نفس المخرج",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "«سالي» كانت غنية وصارت خادمة. مين اللي رجّع لها ثروتها بالأخير؟",
+  "newanswer": "شريك أبوها",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "في «ناروتو»، مين أعطى «كاكاشي» عينه الشارينغان؟",
+  "newanswer": "أوبيتو",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "مين أنا؟ خسرت يدي ورجلي وأنا أحاول أرجّع أمي.",
+  "newanswer": "إدوارد إلريك",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "مين أنا؟ بنت رباها أبوها كأنها ولد، وصارت قائدة بالحرس الملكي الفرنسي.",
+  "newanswer": "ليدي أوسكار",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أنمي الطفولة",
+  "now": 500,
+  "newq": "ليش «عبقور» (دورايمون) ما عنده أذان؟",
+  "newanswer": "فار قرضها وهو نايم",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 400,
+  "newq": "وش الغريب: زيدان، كاكا، إنييستا، كرويف؟ (فكّر بكأس العالم)",
+  "newanswer": "كرويف",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 400,
+  "newq": "وش المشترك بين بيليه ومبابي بنهائي كأس العالم؟",
+  "newanswer": "سجلوا وهم تحت العشرين",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 500,
+  "newq": "مين أنا؟ سجلت أول هاتريك في نهائي كأس عالم، سنة 1966.",
+  "newanswer": "جيف هيرست",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 500,
+  "newq": "أسرع هدف بتاريخ كأس العالم جا قبل لا تمر 11 ثانية. لأي منتخب؟",
+  "newanswer": "تركيا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 500,
+  "newq": "وش المنتخب اللي وصل نهائي المونديال ثلاث مرات وما أخذه ولا مرة؟",
+  "newanswer": "هولندا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 500,
+  "newq": "البطاقة الصفراء والحمراء، صاحب الفكرة استوحاها من إيش؟",
+  "newanswer": "إشارة المرور",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "أساطير الكرة",
+  "now": 500,
+  "newq": "كأس العالم الأولى انسرقت في إنجلترا سنة 1966. مين لقاها؟",
+  "newanswer": "كلب",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 300,
+  "newq": "صح ولا غلط: ابن نوح لحق السفينة في آخر لحظة.",
+  "newanswer": "غلط، لجأ للجبل وغرق",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 300,
+  "newq": "مين أنا؟ جاني ضيوف، فجاني قومي يهرعون، وخفت على ضيوفي.",
+  "newanswer": "لوط",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 300,
+  "newq": "رتّبهم حسب الزمن، من الأقدم:",
+  "newanswer": "نوح، إبراهيم، موسى، عيسى",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 300,
+  "newq": "مين أنا؟ القرآن وصفني بأني «أوّاب»، وكانت الجبال تسبّح معي.",
+  "newanswer": "داود",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 400,
+  "newq": "مين أنا؟ أخوي قال عني إني أفصح منه لسانًا، وطلب أكون معه.",
+  "newanswer": "هارون",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 400,
+  "newq": "وش المشترك اللي ذكره القرآن بين آدم وعيسى؟",
+  "newanswer": "الله خلقهم بدون أب",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 400,
+  "newq": "وش الغريب؟ قميص يوسف ظهر في هالمواقف إلا واحد:",
+  "newanswer": "لما لبسه الملك",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "إبراهيم سأل ربه كيف يحيي الموتى. كم طير أمره ياخذ؟",
+  "newanswer": "أربعة",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "وش الغريب؟ واحد منهم ما ذُكر اسمه في القرآن:",
+  "newanswer": "الخضر",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "النملة حذّرت قومها من سليمان وجنوده، وعذرتهم بأي كلمتين؟",
+  "newanswer": "لا يشعرون",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "مين اللي دعا: «ربِّ لا تذرني فردًا»؟",
+  "newanswer": "زكريا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "مين النبي اللي قيل له: «خذ الكتاب بقوة»؟",
+  "newanswer": "يحيى",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "صح ولا غلط: جسد فرعون ضاع في البحر وما أحد شافه.",
+  "newanswer": "غلط، الله نجّاه ببدنه ليكون آية",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "قصص الأنبياء",
+  "now": 500,
+  "newq": "في سورة يس، أهل القرية جاهم كم رسول؟",
+  "newanswer": "ثلاثة",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 100,
+  "newq": "وش اسم وكالة الفضاء الأمريكية؟",
+  "newanswer": "ناسا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 300,
+  "newq": "وش المشترك بين سهيل والشِّعرى والشمس؟",
+  "newanswer": "كلها نجوم",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 400,
+  "newq": "رتّبها من الأصغر للأكبر:",
+  "newanswer": "عطارد، المريخ، الزهرة، الأرض",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 400,
+  "newq": "وش المشترك بين عطارد والزهرة، وما يشاركهم فيه أي كوكب ثاني؟",
+  "newanswer": "ما عندهم ولا قمر",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 400,
+  "newq": "صح ولا غلط: سور الصين العظيم تشوفه بعينك من القمر.",
+  "newanswer": "غلط، ما ينشاف",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 500,
+  "newq": "صح ولا غلط: رواد الفضاء يرجعون أقصر من قبل.",
+  "newanswer": "غلط، يطولون شوي في الفضاء",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 500,
+  "newq": "وش المشترك بين أغلب أسماء أقمار أورانوس؟",
+  "newanswer": "شخصيات من الأدب الإنجليزي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 500,
+  "newq": "رواد محطة الفضاء، كم مرة تقريبًا تشرق عليهم الشمس في اليوم؟",
+  "newanswer": "16 مرة",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 500,
+  "newq": "رواد ناسا زرعوا خضرة في المحطة وأكلوها، وصارت خبر عالمي. وش هي؟",
+  "newanswer": "الخس",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 500,
+  "newq": "ذهب خاتمك أقدم من الأرض. العلماء يقولون إنه تكوّن من إيش؟",
+  "newanswer": "تصادم نجوم ميتة",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "فضاء",
+  "now": 500,
+  "newq": "مين أنا؟ أول امرأة طلعت للفضاء.",
+  "newanswer": "فالنتينا تيريشكوفا",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 300,
+  "newq": "وش الغريب: العليا، الملز، البطحاء، البلد؟",
+  "newanswer": "البلد",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 300,
+  "newq": "مين أنا؟ حي في الرياض فيني حديقة الحيوان.",
+  "newanswer": "الملز",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 400,
+  "newq": "رتّبها من الأقدم: جامعة الملك سعود، مطار الملك خالد، استاد الملك فهد، أول موسم الرياض.",
+  "newanswer": "الجامعة، المطار، الاستاد، الموسم",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 400,
+  "newq": "وش الغريب؟ ألوان خطوط مترو الرياض فيها كل هذي إلا:",
+  "newanswer": "الوردي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 400,
+  "newq": "أسرع قطار ملاهي بالعالم انفتح في القدية، واسمه على طير. وش هو؟",
+  "newanswer": "الصقر",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 400,
+  "newq": "وش الغريب: وادي حنيفة، وادي لبن، وادي السلي، وادي الرمة؟",
+  "newanswer": "وادي الرمة",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "«المصمك» مو اسم شخص. وش معنى الكلمة؟",
+  "newanswer": "البناء السميك المرتفع",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "مين أنا؟ رحّالة إنجليزي سكنت الرياض، وأسلمت، وتسميت عبدالله.",
+  "newanswer": "جون فيلبي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "وش المشترك بين «دخنة» و«الثميري» أيام أول؟",
+  "newanswer": "بوابات في سور الرياض",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "ليش «البطحاء» بوسط الرياض اسمها كذا؟",
+  "newanswer": "لأنها كانت مجرى وادي",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "مين أنا؟ ملعب في الرياض، كان اسمي «مرسول بارك».",
+  "newanswer": "الأول بارك",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "مهرجان الصقور الكبير اللي يعتبر الأكبر بالعالم، يقام وين شمال الرياض؟",
+  "newanswer": "ملهم",
+  "why": "new"
+ },
+ {
+  "kind": "added",
+  "cat": "الرياض",
+  "now": 500,
+  "newq": "مزاين الإبل الكبير، مهرجان الملك عبدالعزيز، يقام وين؟",
+  "newanswer": "الصياهد",
+  "why": "new"
+ }
+]

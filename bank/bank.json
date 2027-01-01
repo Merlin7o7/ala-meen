@@ -2,19 +2,6 @@
  {
   "category": "أنمي الطفولة",
   "level": 100,
-  "q": "«كابتن ماجد» يلعب أي رياضة؟",
-  "answer": "كرة القدم",
-  "wrong": [
-   "السلة",
-   "الطائرة",
-   "التنس"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Captain_Tsubasa",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 100,
   "q": "المحقق الصغير اللي لابس نظارة وبابيون أحمر؟",
   "answer": "كونان",
   "wrong": [
@@ -41,12 +28,12 @@
  {
   "category": "أنمي الطفولة",
   "level": 100,
-  "q": "في «دراغون بول»، كم كرة لازم تجمع عشان يطلع التنين؟",
-  "answer": "7",
+  "q": "صح ولا غلط: في «دراغون بول» تكفيك خمس كرات عشان يطلع التنين.",
+  "answer": "غلط، لازم سبع",
   "wrong": [
-   "5",
-   "10",
-   "12"
+   "صح، خمس تكفي",
+   "غلط، لازم عشر",
+   "غلط، لازم تسع"
   ],
   "source": "https://en.wikipedia.org/wiki/Dragon_Ball",
   "checked": true
@@ -67,32 +54,6 @@
  {
   "category": "أنمي الطفولة",
   "level": 100,
-  "q": "«بيبليد» لعبة تلعبها بإيش؟",
-  "answer": "البلابل",
-  "wrong": [
-   "السيارات",
-   "الروبوتات",
-   "الطيارات"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Beyblade",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 100,
-  "q": "«سلام دانك» عن أي رياضة؟",
-  "answer": "كرة السلة",
-  "wrong": [
-   "الطائرة",
-   "القدم",
-   "البيسبول"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Slam_Dunk_%28manga%29",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 100,
   "q": "وش الروبوت العملاق اللي يقوده «دايسكي» ويحمي الأرض؟",
   "answer": "غرندايزر",
   "wrong": [
@@ -101,6 +62,45 @@
    "فولترون"
   ],
   "source": "https://en.wikipedia.org/wiki/Grendizer",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 100,
+  "q": "في «دراغون بول»، غوكو من أي جنس فضائي؟",
+  "answer": "السايان",
+  "wrong": [
+   "الناميك",
+   "الأندرويد",
+   "الكاي"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Goku",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 100,
+  "q": "«النمر المقنع» يلعب أي رياضة؟",
+  "answer": "المصارعة",
+  "wrong": [
+   "الملاكمة",
+   "الكاراتيه",
+   "الجودو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Tiger_Mask",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 100,
+  "q": "مين أنا؟ جسمي يتمطط، وقبعة القش ما تفارقني.",
+  "answer": "لوفي",
+  "wrong": [
+   "زورو",
+   "ناروتو",
+   "غوكو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Monkey_D._Luffy",
   "checked": true
  },
  {
@@ -119,25 +119,12 @@
  {
   "category": "أنمي الطفولة",
   "level": 200,
-  "q": "في «ديجيمون»، وش اسم رفيق «تاي»؟",
-  "answer": "أغومون",
+  "q": "صح ولا غلط: «غون» طلع يدوّر على أمه.",
+  "answer": "غلط، يدوّر على أبوه",
   "wrong": [
-   "غابومون",
-   "باتامون",
-   "بالمون"
-  ],
-  "source": "https://en.wikipedia.org/wiki/List_of_Digimon_Adventure_characters",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 200,
-  "q": "في «القناص»، وش يدور «غون»؟",
-  "answer": "أبوه",
-  "wrong": [
-   "أمه",
-   "كنز",
-   "أخوه"
+   "صح، على أمه",
+   "غلط، يدوّر على كنز",
+   "غلط، يدوّر على أخوه"
   ],
   "source": "https://en.wikipedia.org/wiki/Hunter_%C3%97_Hunter",
   "checked": true
@@ -145,7 +132,7 @@
  {
   "category": "أنمي الطفولة",
   "level": 200,
-  "q": "في «بوكيمون»، وش البوكيمون اللي ينام ويسدّ الطريق؟",
+  "q": "مين أنا؟ بوكيمون ما ورايه إلا النوم، وأسدّ الطريق على الناس.",
   "answer": "سنورلاكس",
   "wrong": [
    "جيغلي باف",
@@ -197,7 +184,7 @@
  {
   "category": "أنمي الطفولة",
   "level": 200,
-  "q": "في «توم وجيري»… لا، في «ماوكلي»، مين الدب اللي يعلمه قانون الغابة؟",
+  "q": "في «ماوكلي»، مين الدب اللي يعلّمه قانون الغابة؟",
   "answer": "بالو",
   "wrong": [
    "باغيرا",
@@ -209,46 +196,7 @@
  },
  {
   "category": "أنمي الطفولة",
-  "level": 300,
-  "q": "في «دراغون بول»، غوكو من أي جنس فضائي؟",
-  "answer": "السايان",
-  "wrong": [
-   "الناميك",
-   "الأندرويد",
-   "الكاي"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Goku",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 300,
-  "q": "«مازنجر» مين مؤلفه، وهو نفسه مؤلف غرندايزر؟ اسمه:",
-  "answer": "غو ناغاي",
-  "wrong": [
-   "أكيرا تورياما",
-   "أوسامو تيزوكا",
-   "هاياو ميازاكي"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Go_Nagai",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 300,
-  "q": "«عدنان ولينا» من إخراج مين؟ صار بعدين من أشهر مخرجي العالم",
-  "answer": "هاياو ميازاكي",
-  "wrong": [
-   "غو ناغاي",
-   "أكيرا تورياما",
-   "إيساو تاكاهاتا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Future_Boy_Conan",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 300,
+  "level": 200,
   "q": "في «كونان»، وش اسم المنظمة اللي أعطته السم؟",
   "answer": "العصابة السوداء",
   "wrong": [
@@ -257,6 +205,19 @@
    "القبعات"
   ],
   "source": "https://en.wikipedia.org/wiki/Case_Closed",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 300,
+  "q": "في «ديجيمون»، وش اسم رفيق «تاي»؟",
+  "answer": "أغومون",
+  "wrong": [
+   "غابومون",
+   "باتامون",
+   "بالمون"
+  ],
+  "source": "https://en.wikipedia.org/wiki/List_of_Digimon_Adventure_characters",
   "checked": true
  },
  {
@@ -275,19 +236,6 @@
  {
   "category": "أنمي الطفولة",
   "level": 300,
-  "q": "«النمر المقنع» يلعب أي رياضة؟",
-  "answer": "المصارعة",
-  "wrong": [
-   "الملاكمة",
-   "الكاراتيه",
-   "الجودو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Tiger_Mask",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 300,
   "q": "«ريمي» راح مع العجوز فيتاليس، وش كانت شغلة فيتاليس؟",
   "answer": "فنان متجول مع حيواناته",
   "wrong": [
@@ -301,222 +249,274 @@
  {
   "category": "أنمي الطفولة",
   "level": 300,
-  "q": "«غرندايزر» أصله من أي كوكب؟",
-  "answer": "فليد",
+  "q": "مين أنا؟ أطبخ، وإذا تهاوشت ما أستخدم إلا رجولي عشان ما أخرّب يديني.",
+  "answer": "سانجي",
   "wrong": [
-   "ناميك",
-   "فيغا",
-   "كريبتون"
+   "زورو",
+   "أوسوب",
+   "لوفي"
   ],
-  "source": "https://en.wikipedia.org/wiki/Grendizer",
+  "source": "https://en.wikipedia.org/wiki/Sanji_%28One_Piece%29",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 300,
+  "q": "الوحش المحبوس داخل «ناروتو»، كم ذيل له؟",
+  "answer": "9",
+  "wrong": [
+   "7",
+   "8",
+   "10"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 300,
+  "q": "مين أنا؟ أقعد القرفصاء، وأمشي حافي، وما أشبع من الحلا وأنا أحل القضية.",
+  "answer": "إل",
+  "wrong": [
+   "لايت",
+   "ريوك",
+   "نير"
+  ],
+  "source": "https://en.wikipedia.org/wiki/L_%28Death_Note%29",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 300,
+  "q": "ليش «ساكوراغي» دخل فريق السلة أصلًا؟",
+  "answer": "عشان يعجب بنت",
+  "wrong": [
+   "عشان يخسّس",
+   "أبوه جبره",
+   "خسر رهان"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Hanamichi_Sakuragi",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 300,
+  "q": "وش الغريب بينهم: أغومون، غابومون، باتامون، ميوث؟",
+  "answer": "ميوث",
+  "wrong": [
+   "أغومون",
+   "غابومون",
+   "باتامون"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Meowth",
   "checked": true
  },
  {
   "category": "أنمي الطفولة",
   "level": 400,
-  "q": "«كابتن ماجد» بالياباني اسمه؟",
-  "answer": "تسوباسا",
+  "q": "في «سبيستون»، الكوكب المخصص للبنات اسمه؟",
+  "answer": "زمردة",
   "wrong": [
-   "هيوغا",
-   "ميساكي",
-   "شينغو"
+   "ياقوتة",
+   "لؤلؤة",
+   "مرجانة"
   ],
-  "source": "https://en.wikipedia.org/wiki/Captain_Tsubasa",
+  "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%8A%D8%B3%D8%AA%D9%88%D9%86",
   "checked": true
  },
  {
   "category": "أنمي الطفولة",
   "level": 400,
-  "q": "مين رسّام ومؤلف «دراغون بول»؟",
-  "answer": "أكيرا تورياما",
+  "q": "مين أنا؟ كنت على كرسي متحرك، وجبال صاحبتي خلّتني أوقف على رجولي.",
+  "answer": "كلارا",
   "wrong": [
-   "ماساشي كيشيموتو",
-   "إيتشيرو أودا",
-   "غوشو أوياما"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Dragon_Ball",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 400,
-  "q": "مين مؤلف «المحقق كونان»؟",
-  "answer": "غوشو أوياما",
-  "wrong": [
-   "يوشيهيرو توغاشي",
-   "أكيرا تورياما",
-   "تيتسويا تشيبا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Case_Closed",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 400,
-  "q": "«القناص» و«يو يو هاكوشو» نفس المؤلف، مين؟",
-  "answer": "يوشيهيرو توغاشي",
-  "wrong": [
-   "أكيرا تورياما",
-   "غوشو أوياما",
-   "تايتي كوبو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Yoshihiro_Togashi",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 400,
-  "q": "«عدنان ولينا» قصته بعد حرب دمرت العالم بأسلحة؟",
-  "answer": "مغناطيسية",
-  "wrong": [
-   "نووية",
-   "بيولوجية",
-   "ليزرية"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Future_Boy_Conan",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 400,
-  "q": "في «بوكيمون»، وش اسم بلدة آش اللي طلع منها؟",
-  "answer": "باليت",
-  "wrong": [
-   "فيريديان",
-   "بيوتر",
-   "سيرولين"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 400,
-  "q": "في «غرندايزر»، الأشرار جايين من إمبراطورية؟",
-  "answer": "فيغا",
-  "wrong": [
-   "الظلام",
-   "زيون",
-   "العناكب"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Grendizer",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 400,
-  "q": "أنمي «هايدي» من اللي اشتغلوا عليه قبل ما يأسسون استوديو «جيبلي»؟ أخرجه:",
-  "answer": "إيساو تاكاهاتا",
-  "wrong": [
-   "غو ناغاي",
-   "ريوزو ناكانيشي",
-   "أوسامو ديزاكي"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Heidi%2C_Girl_of_the_Alps",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "«مغامرات عدنان» مأخوذ من رواية أمريكية اسمها؟",
-  "answer": "المدّ العظيم",
-  "wrong": [
-   "جزيرة الكنز",
-   "الأوقيانوس",
-   "رحلة إلى المركز"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Future_Boy_Conan",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "«غرندايزر» في الأنمي يطلع من قاعدة تحت قيادة دكتور، وش اسمه بالياباني؟",
-  "answer": "أومون",
-  "wrong": [
-   "أوتشانوميزو",
-   "أغاسا",
-   "أوكيدو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Grendizer",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "«تسوباسا» (ماجد) انتقل يلعب في أي دولة عشان يصير محترف؟",
-  "answer": "البرازيل",
-  "wrong": [
-   "إيطاليا",
-   "إسبانيا",
-   "ألمانيا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Captain_Tsubasa",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "لقب «إيدوغاوا» اللي اختاره كونان مأخوذ من كاتب ياباني، مين؟",
-  "answer": "رانبو",
-  "wrong": [
-   "موراكامي",
-   "ناتسومي",
-   "أكوتاغاوا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Jimmy_Kudo",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "قصة «سالي» من رواية «الأميرة الصغيرة»، كاتبتها؟",
-  "answer": "فرانسيس هودجسون برنيت",
-  "wrong": [
-   "لويزا ماي ألكوت",
-   "جوانا شبيري",
-   "لوسي مونتغمري"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Princess_Sarah_%28TV_series%29",
-  "checked": true
- },
- {
-  "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "رواية «هايدي» الأصلية كتبتها سويسرية اسمها؟",
-  "answer": "يوهانا شبيري",
-  "wrong": [
-   "أستريد ليندغرين",
-   "سلمى لاغرلوف",
-   "إينيد بليتون"
+   "لينا",
+   "سالي",
+   "ساندي"
   ],
   "source": "https://en.wikipedia.org/wiki/Heidi",
   "checked": true
  },
  {
   "category": "أنمي الطفولة",
-  "level": 500,
-  "q": "قبل ما يصير بيكاتشو تميمة السلسلة، بوكيمون بدت كإيش؟",
-  "answer": "لعبة فيديو",
+  "level": 400,
+  "q": "في «يوغي يو»، «التنين الأبيض ذو العيون الزرقاء» ورقة مين المفضلة؟",
+  "answer": "كايبا",
   "wrong": [
-   "مانجا",
-   "لعبة ورق",
-   "فيلم سينما"
+   "جوي",
+   "يوغي",
+   "بيغاسوس"
   ],
-  "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
+  "source": "https://en.wikipedia.org/wiki/Seto_Kaiba",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 400,
+  "q": "أكمل شعار «ماجد» من القصة: «الكرة هي…»",
+  "answer": "صديقتي",
+  "wrong": [
+   "حياتي",
+   "سلاحي",
+   "أختي"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Captain_Tsubasa",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 400,
+  "q": "في «مذكرة الموت»، وش الفاكهة اللي «ريوك» مدمن عليها؟",
+  "answer": "التفاح",
+  "wrong": [
+   "الموز",
+   "العنب",
+   "الرمان"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ryuk_%28Death_Note%29",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 400,
+  "q": "رتّب أسوار «هجوم العمالقة» من برّا لداخل:",
+  "answer": "ماريا ثم روز ثم سينا",
+  "wrong": [
+   "روز ثم ماريا ثم سينا",
+   "سينا ثم روز ثم ماريا",
+   "ماريا ثم سينا ثم روز"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Attack_on_Titan",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 400,
+  "q": "في «القناص»، «كيلوا» من عيلة شغلتها الموروثة؟",
+  "answer": "القتل المأجور",
+  "wrong": [
+   "صيد الكنوز",
+   "الطبخ",
+   "صناعة السيوف"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Killua_Zoldyck",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 400,
+  "q": "مين أنا؟ أقوى جندي عند البشر، قصير، وما أطيق الغبار.",
+  "answer": "ليفاي",
+  "wrong": [
+   "إيرين",
+   "أرمين",
+   "إيروين"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Levi_Ackerman",
   "checked": true
  },
  {
   "category": "أنمي الطفولة",
   "level": 500,
-  "q": "في «بوكيمون»، مين مبتكر السلسلة؟",
-  "answer": "ساتوشي تاجيري",
+  "q": "«ماجد» اسمه بالياباني «تسوباسا»، ومو صدفة إن المؤلف اختار له هالاسم. وش معناه؟",
+  "answer": "أجنحة",
   "wrong": [
-   "شيغيرو مياموتو",
-   "جونيتشي ماسودا",
-   "هيديو كوجيما"
+   "صقر",
+   "ريح",
+   "نجم"
   ],
-  "source": "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
+  "source": "https://en.wikipedia.org/wiki/Tsubasa_Oozora",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "«ريمي» اللي بكّتنا طلعت بنت في نسخة التسعينات. وفي الرواية الأصلية كان؟",
+  "answer": "ولد",
+  "wrong": [
+   "بنت برضه",
+   "قرد يتكلم",
+   "أخو وأخته"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sans_Famille",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "وش المشترك بين «عدنان ولينا» وفيلم «المخطوفة» اللي أخذ أوسكار؟",
+  "answer": "نفس المخرج",
+  "wrong": [
+   "نفس الرواية",
+   "نفس بطلة الدبلجة اليابانية",
+   "نفس سنة الإنتاج"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "«سالي» كانت غنية وصارت خادمة. مين اللي رجّع لها ثروتها بالأخير؟",
+  "answer": "شريك أبوها",
+  "wrong": [
+   "مديرة المدرسة",
+   "عمّها",
+   "جدّها"
+  ],
+  "source": "https://en.wikipedia.org/wiki/A_Little_Princess",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "في «ناروتو»، مين أعطى «كاكاشي» عينه الشارينغان؟",
+  "answer": "أوبيتو",
+  "wrong": [
+   "إيتاتشي",
+   "ساسكي",
+   "ميناتو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kakashi_Hatake",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "مين أنا؟ خسرت يدي ورجلي وأنا أحاول أرجّع أمي.",
+  "answer": "إدوارد إلريك",
+  "wrong": [
+   "ألفونس إلريك",
+   "غاتس",
+   "إيتشيغو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Edward_Elric",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "مين أنا؟ بنت رباها أبوها كأنها ولد، وصارت قائدة بالحرس الملكي الفرنسي.",
+  "answer": "ليدي أوسكار",
+  "wrong": [
+   "ماري أنطوانيت",
+   "ساندي بيل",
+   "نادية"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Rose_of_Versailles",
+  "checked": true
+ },
+ {
+  "category": "أنمي الطفولة",
+  "level": 500,
+  "q": "ليش «عبقور» (دورايمون) ما عنده أذان؟",
+  "answer": "فار قرضها وهو نايم",
+  "wrong": [
+   "طاحت وهو يطير",
+   "انصنع بدونها",
+   "باعها عشان أداة"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Doraemon_%28character%29",
   "checked": true
  },
  {
@@ -562,22 +562,15 @@
  {
   "category": "أساطير الكرة",
   "level": 100,
-  "q": "أسطورة البرازيل اللي فاز بكأس العالم ثلاث مرات؟",
+  "q": "مين أنا؟ أنا اللاعب الوحيد اللي أخذ كأس العالم ثلاث مرات.",
   "answer": "بيليه",
   "wrong": [
    "رونالدو",
-   "رونالدينيو",
-   "روماريو"
+   "مارادونا",
+   "كافو"
   ],
   "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
-  "checked": true,
-  "picture": {
-   "file": "Pele_con_brasil_(cropped).jpg",
-   "licence": "Public domain",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
-   "clue": false
-  }
+  "checked": true
  },
  {
   "category": "أساطير الكرة",
@@ -595,27 +588,7 @@
  {
   "category": "أساطير الكرة",
   "level": 100,
-  "q": "مدافع أو لاعب… مين صاحب «يد الله» في 1986؟",
-  "answer": "مارادونا",
-  "wrong": [
-   "بيليه",
-   "بلاتيني",
-   "زيكو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Diego_Maradona",
-  "checked": true,
-  "picture": {
-   "file": "Argentina_celebrando_copa_(cropped).jpg",
-   "licence": "Public domain",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 100,
-  "q": "«الفرعون المصري» في ليفربول؟",
+  "q": "مين أنا؟ مصري، وجمهور ليفربول يغني لي «الملك المصري».",
   "answer": "محمد صلاح",
   "wrong": [
    "محمد النني",
@@ -655,26 +628,6 @@
  {
   "category": "أساطير الكرة",
   "level": 100,
-  "q": "الساحر البرازيلي صاحب الابتسامة والمهارات في برشلونة؟",
-  "answer": "رونالدينيو",
-  "wrong": [
-   "كاكا",
-   "ريفالدو",
-   "روبينيو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Ronaldinho",
-  "checked": true,
-  "picture": {
-   "file": "2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg/500px-2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 200,
   "q": "مين سجل الهدف المشهور ضد بلجيكا 1994 من نص الملعب تقريبًا؟",
   "answer": "سعيد العويران",
   "wrong": [
@@ -687,13 +640,53 @@
  },
  {
   "category": "أساطير الكرة",
+  "level": 100,
+  "q": "المدرب اللي درّب السعودية في فوزها على الأرجنتين 2022؟",
+  "answer": "هيرفي رينارد",
+  "wrong": [
+   "خوان بيتزي",
+   "مانشيني",
+   "فان مارفيك"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Herv%C3%A9_Renard",
+  "checked": true,
+  "picture": {
+   "file": "Hervé_Renard.jpg",
+   "licence": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Herv%C3%A9_Renard.jpg/500px-Herv%C3%A9_Renard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Herv%C3%A9_Renard.jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "أساطير الكرة",
   "level": 200,
-  "q": "البرازيلي الملقب «الظاهرة»؟",
+  "q": "صح ولا غلط: هدف «يد الله» سنة 1986 سجله بيليه.",
+  "answer": "غلط، سجله مارادونا",
+  "wrong": [
+   "صح، سجله بيليه",
+   "غلط، سجله بلاتيني",
+   "غلط، سجله زيكو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Diego_Maradona",
+  "checked": true,
+  "picture": {
+   "file": "Argentina_celebrando_copa_(cropped).jpg",
+   "licence": "Public domain",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 200,
+  "q": "مين أنا؟ مهاجم برازيلي، لقبي «الظاهرة».",
   "answer": "رونالدو نازاريو",
   "wrong": [
    "رونالدينيو",
    "أدريانو",
-   "نيمار"
+   "روماريو"
   ],
   "source": "https://en.wikipedia.org/wiki/Ronaldo_%28Brazilian_footballer%29",
   "checked": true,
@@ -702,46 +695,6 @@
    "licence": "CC BY-SA 4.0",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg/500px-12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_(cropped2).jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 200,
-  "q": "مهاجم أرسنال الفرنسي وهدافهم التاريخي؟",
-  "answer": "تيري هنري",
-  "wrong": [
-   "أنيلكا",
-   "تريزيغيه",
-   "فيلتورد"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
-  "checked": true,
-  "picture": {
-   "file": "Thierry_Henry_(51649035951)_(cropped).jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Thierry_Henry_%2851649035951%29_%28cropped%29.jpg/500px-Thierry_Henry_%2851649035951%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 200,
-  "q": "حارس إيطاليا اللي فاز بمونديال 2006 ولعب سنين طويلة في يوفنتوس؟",
-  "answer": "بوفون",
-  "wrong": [
-   "دينو زوف",
-   "بيروزي",
-   "توليدو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
-  "checked": true,
-  "picture": {
-   "file": "Norway_Italy_-_June_2025_A_44_(Gianluigi_Buffon).jpg",
-   "licence": "CC BY 4.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg/500px-Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_44_(Gianluigi_Buffon).jpg",
    "clue": false
   }
  },
@@ -768,6 +721,85 @@
  {
   "category": "أساطير الكرة",
   "level": 200,
+  "q": "مين شارك في أربع نسخ لكأس العالم وسجّل في ثلاث منها؟",
+  "answer": "سامي الجابر",
+  "wrong": [
+   "ماجد عبدالله",
+   "محمد الدعيع",
+   "نواف التمياط"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sami_Al-Jaber",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 200,
+  "q": "مين لعب كل مسيرته مع روما ولقّبوه «ملك روما»؟",
+  "answer": "توتي",
+  "wrong": [
+   "دي روسي",
+   "دل بييرو",
+   "باتيستوتا"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Francesco_Totti",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 200,
+  "q": "أي حارس سعودي لعب أكثر من 150 مباراة دولية؟",
+  "answer": "محمد الدعيع",
+  "wrong": [
+   "وليد عبدالله",
+   "محمد العويس",
+   "مبروك زايد"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mohamed_Al-Deayea",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 200,
+  "q": "مين أنا؟ مدافع إيطالي، ما لبست غير قميص ميلان، وكنت قائدهم.",
+  "answer": "مالديني",
+  "wrong": [
+   "كانافارو",
+   "نيستا",
+   "زامبروتا"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Paolo_Maldini",
+  "checked": true,
+  "picture": {
+   "file": "Paolo_Maldini_AC_Milan_Technical_director_2018.jpg",
+   "licence": "CC BY 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg/500px-Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_AC_Milan_Technical_director_2018.jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 200,
+  "q": "البرازيلي صاحب الركلة الحرة «المستحيلة» ضد فرنسا 1997؟",
+  "answer": "روبرتو كارلوس",
+  "wrong": [
+   "كافو",
+   "جونينيو",
+   "ريفالدو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Roberto_Carlos",
+  "checked": true,
+  "picture": {
+   "file": "LS3_1288_(53332367864)_(cropped).jpg",
+   "licence": "CC BY 2.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/LS3_1288_%2853332367864%29_%28cropped%29.jpg/500px-LS3_1288_%2853332367864%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 300,
   "q": "وش لقب هذا الأسطورة الألماني اللي بالصورة؟",
   "answer": "القيصر",
   "wrong": [
@@ -784,39 +816,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg",
    "clue": true
   }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 200,
-  "q": "المشهور بالركلات الحرة المقوسة، إنجليزي ولعب لمانشستر وريال مدريد؟",
-  "answer": "بيكهام",
-  "wrong": [
-   "جيرارد",
-   "لامبارد",
-   "أوين"
-  ],
-  "source": "https://en.wikipedia.org/wiki/David_Beckham",
-  "checked": true,
-  "picture": {
-   "file": "David_Beckham_UNICEF_(cropped2).jpg",
-   "licence": "CC BY 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/500px-David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 200,
-  "q": "مين شارك في أربع نسخ لكأس العالم وسجّل في ثلاث منها؟",
-  "answer": "سامي الجابر",
-  "wrong": [
-   "ماجد عبدالله",
-   "محمد الدعيع",
-   "نواف التمياط"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Sami_Al-Jaber",
-  "checked": true
  },
  {
   "category": "أساطير الكرة",
@@ -861,12 +860,12 @@
  {
   "category": "أساطير الكرة",
   "level": 300,
-  "q": "«الملك» لقب أي أسطورة لمانشستر يونايتد فرنسي؟",
+  "q": "مين أنا؟ فرنسي، ياقة قميصي دايم مرفوعة، وجمهور مانشستر يناديني «الملك».",
   "answer": "كانتونا",
   "wrong": [
    "بلاتيني",
    "هنري",
-   "غينولا"
+   "جينولا"
   ],
   "source": "https://en.wikipedia.org/wiki/Eric_Cantona",
   "checked": true,
@@ -901,52 +900,66 @@
  {
   "category": "أساطير الكرة",
   "level": 300,
-  "q": "مين لعب كل مسيرته مع روما ولقّبوه «ملك روما»؟",
-  "answer": "توتي",
+  "q": "الهنغاري اللي سمّوا باسمه جائزة أجمل هدف؟",
+  "answer": "بوشكاش",
   "wrong": [
-   "دي روسي",
-   "دل بييرو",
-   "باتيستوتا"
+   "كوبالا",
+   "تشيبور",
+   "هيديكوتي"
   ],
-  "source": "https://en.wikipedia.org/wiki/Francesco_Totti",
-  "checked": true
- },
- {
-  "category": "أساطير الكرة",
-  "level": 300,
-  "q": "أي حارس سعودي لعب أكثر من 150 مباراة دولية؟",
-  "answer": "محمد الدعيع",
-  "wrong": [
-   "وليد عبدالله",
-   "محمد العويس",
-   "مبروك زايد"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Mohamed_Al-Deayea",
-  "checked": true
- },
- {
-  "category": "أساطير الكرة",
-  "level": 300,
-  "q": "أي مهاجم ألماني لقبه «دير بومبر»؟",
-  "answer": "غيرد مولر",
-  "wrong": [
-   "كلوزه",
-   "رومينيغه",
-   "فولر"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Gerd_M%C3%BCller",
+  "source": "https://en.wikipedia.org/wiki/FIFA_Pusk%C3%A1s_Award",
   "checked": true,
   "picture": {
-   "file": "Gerd_Müller_c1973_(cropped).jpg",
+   "file": "Ferenc_Puskas_en_1965.jpg",
    "licence": "Public domain",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Gerd_M%C3%BCller_c1973_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_c1973_(cropped).jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferenc_Puskas_en_1965.jpg",
    "clue": false
   }
  },
  {
   "category": "أساطير الكرة",
   "level": 300,
+  "q": "مين أنا؟ حارس كولومبي، صدّيت كرة بكعبي ورجولي طايرة فوق راسي.",
+  "answer": "هيغيتا",
+  "wrong": [
+   "أوسبينا",
+   "موندراغون",
+   "كوردوبا"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Higuita",
+  "checked": true,
+  "picture": {
+   "file": "René_Higuita,_2007.jpg",
+   "licence": "Public domain",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ren%C3%A9_Higuita%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Higuita,_2007.jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 300,
+  "q": "أسطورة الكاميرون اللي سجل في مونديال وعمره 42؟",
+  "answer": "روجيه ميلا",
+  "wrong": [
+   "إيتو",
+   "أومام بيك",
+   "نكونو"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Roger_Milla",
+  "checked": true,
+  "picture": {
+   "file": "Milla2008cropped.jpg",
+   "licence": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Milla2008cropped.jpg/500px-Milla2008cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Milla2008cropped.jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 400,
   "q": "«الفهد الأسود» أو «اللؤلؤة السوداء» البرتغالي القديم من موزمبيق؟",
   "answer": "أوزيبيو",
   "wrong": [
@@ -967,45 +980,12 @@
  {
   "category": "أساطير الكرة",
   "level": 400,
-  "q": "الهنغاري اللي سمّوا باسمه جائزة أجمل هدف؟",
-  "answer": "بوشكاش",
-  "wrong": [
-   "كوبالا",
-   "تشيبور",
-   "هيديكوتي"
-  ],
-  "source": "https://en.wikipedia.org/wiki/FIFA_Pusk%C3%A1s_Award",
-  "checked": true,
-  "picture": {
-   "file": "Ferenc_Puskas_en_1965.jpg",
-   "licence": "Public domain",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Ferenc_Puskas_en_1965.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 400,
-  "q": "مين أول لاعب آسيوي أو سعودي… من أول سعودي يحترف في الدوري الإنجليزي؟",
-  "answer": "سامي الجابر",
-  "wrong": [
-   "فهد الغشيان",
-   "ياسر القحطاني",
-   "أسامة هوساوي"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Sami_Al-Jaber",
-  "checked": true
- },
- {
-  "category": "أساطير الكرة",
-  "level": 400,
-  "q": "أسطورة ريال مدريد الأرجنتيني في الخمسينات، لقبه «السهم الأشقر»؟",
+  "q": "مين أنا؟ أرجنتيني، لعبت لمنتخب إسبانيا، ولقبي «السهم الأشقر».",
   "answer": "دي ستيفانو",
   "wrong": [
-   "كوبا",
-   "خينتو",
-   "سيفوري"
+   "كوبالا",
+   "سيفوري",
+   "كيمبس"
   ],
   "source": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
   "checked": true,
@@ -1014,26 +994,6 @@
    "licence": "Public domain",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Alfredo_Di_Stefano_River_Plate.jpg/500px-Alfredo_Di_Stefano_River_Plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Alfredo_Di_Stefano_River_Plate.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 400,
-  "q": "المدافع الإيطالي اللي قضى كل مسيرته في ميلان وقائده؟",
-  "answer": "مالديني",
-  "wrong": [
-   "كانافارو",
-   "نيستا",
-   "زامبروتا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Paolo_Maldini",
-  "checked": true,
-  "picture": {
-   "file": "Paolo_Maldini_AC_Milan_Technical_director_2018.jpg",
-   "licence": "CC BY 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg/500px-Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_AC_Milan_Technical_director_2018.jpg",
    "clue": false
   }
  },
@@ -1060,26 +1020,78 @@
  {
   "category": "أساطير الكرة",
   "level": 400,
-  "q": "البرازيلي صاحب الركلة الحرة «المستحيلة» ضد فرنسا 1997؟",
-  "answer": "روبرتو كارلوس",
+  "q": "صح ولا غلط: أول هدف سعودي بتاريخ كأس العالم سجله سامي الجابر.",
+  "answer": "غلط، سجله فؤاد أنور",
   "wrong": [
-   "كافو",
-   "جونينيو",
-   "ريفالدو"
+   "صح، سجله سامي",
+   "غلط، سجله سعيد العويران",
+   "غلط، سجله ماجد عبدالله"
   ],
-  "source": "https://en.wikipedia.org/wiki/Roberto_Carlos",
+  "source": "https://en.wikipedia.org/wiki/Fuad_Anwar",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 400,
+  "q": "مين النجم البلغاري اللي تقاسم صدارة هدافي مونديال 1994؟",
+  "answer": "ستويتشكوف",
+  "wrong": [
+   "بينيف",
+   "ليتشكوف",
+   "بالاكوف"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
   "checked": true,
   "picture": {
-   "file": "LS3_1288_(53332367864)_(cropped).jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/LS3_1288_%2853332367864%29_%28cropped%29.jpg/500px-LS3_1288_%2853332367864%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg",
+   "file": "Stoichkov_in_2016.jpg",
+   "licence": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Stoichkov_in_2016.jpg/500px-Stoichkov_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Stoichkov_in_2016.jpg",
    "clue": false
   }
  },
  {
   "category": "أساطير الكرة",
   "level": 400,
+  "q": "وش المشترك: زاغالو، وبيكنباور، وديشامب؟",
+  "answer": "أخذوا المونديال لاعبين ومدربين",
+  "wrong": [
+   "كلهم أخذوا الكرة الذهبية مرتين",
+   "كلهم كانوا حراس",
+   "كلهم دربوا السعودية"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Didier_Deschamps",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 400,
+  "q": "وش الغريب: زيدان، كاكا، إنييستا، كرويف؟ (فكّر بكأس العالم)",
+  "answer": "كرويف",
+  "wrong": [
+   "زيدان",
+   "كاكا",
+   "إنييستا"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 400,
+  "q": "وش المشترك بين بيليه ومبابي بنهائي كأس العالم؟",
+  "answer": "سجلوا وهم تحت العشرين",
+  "wrong": [
+   "سجلوا هاتريك",
+   "انطردوا",
+   "ضيعوا بلنتي"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 500,
   "q": "مين أول لاعب في التاريخ ياخذ الكرة الذهبية؟",
   "answer": "ستانلي ماثيوز",
   "wrong": [
@@ -1088,19 +1100,6 @@
    "كوبا"
   ],
   "source": "https://en.wikipedia.org/wiki/Stanley_Matthews",
-  "checked": true
- },
- {
-  "category": "أساطير الكرة",
-  "level": 400,
-  "q": "قبل الكرة، جورج ويا لعب لأي نادي فرنسي درّبه فيه فينغر؟",
-  "answer": "موناكو",
-  "wrong": [
-   "مارسيليا",
-   "ليون",
-   "نانت"
-  ],
-  "source": "https://en.wikipedia.org/wiki/George_Weah",
   "checked": true
  },
  {
@@ -1120,59 +1119,6 @@
    "licence": "Public domain",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Just_Fontaine_en_1958.jpg/500px-Just_Fontaine_en_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Just_Fontaine_en_1958.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 500,
-  "q": "المدرب اللي درّب السعودية في فوزها على الأرجنتين 2022؟",
-  "answer": "هيرفي رينارد",
-  "wrong": [
-   "خوان بيتزي",
-   "مانشيني",
-   "فان مارفيك"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Herv%C3%A9_Renard",
-  "checked": true,
-  "picture": {
-   "file": "Hervé_Renard.jpg",
-   "licence": "CC BY-SA 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Herv%C3%A9_Renard.jpg/500px-Herv%C3%A9_Renard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Herv%C3%A9_Renard.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "أساطير الكرة",
-  "level": 500,
-  "q": "أول هدف سعودي في تاريخ كأس العالم سجله؟",
-  "answer": "فؤاد أنور",
-  "wrong": [
-   "سامي الجابر",
-   "سعيد العويران",
-   "حمزة إدريس"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Fuad_Anwar",
-  "checked": true
- },
- {
-  "category": "أساطير الكرة",
-  "level": 500,
-  "q": "أي حارس كولومبي مشهور بحركة «العقرب»؟",
-  "answer": "هيغيتا",
-  "wrong": [
-   "أوسبينا",
-   "موندراغون",
-   "كوردوبا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Higuita",
-  "checked": true,
-  "picture": {
-   "file": "René_Higuita,_2007.jpg",
-   "licence": "Public domain",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ren%C3%A9_Higuita%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Higuita,_2007.jpg",
    "clue": false
   }
  },
@@ -1199,74 +1145,79 @@
  {
   "category": "أساطير الكرة",
   "level": 500,
-  "q": "مين النجم البلغاري اللي تقاسم صدارة هدافي مونديال 1994؟",
-  "answer": "ستويتشكوف",
+  "q": "مين أنا؟ سجلت أول هاتريك في نهائي كأس عالم، سنة 1966.",
+  "answer": "جيف هيرست",
   "wrong": [
-   "بينيف",
-   "ليتشكوف",
-   "بالاكوف"
+   "بوبي تشارلتون",
+   "أوزيبيو",
+   "غيرد مولر"
   ],
-  "source": "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
-  "checked": true,
-  "picture": {
-   "file": "Stoichkov_in_2016.jpg",
-   "licence": "CC BY-SA 4.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Stoichkov_in_2016.jpg/500px-Stoichkov_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Stoichkov_in_2016.jpg",
-   "clue": false
-  }
+  "source": "https://en.wikipedia.org/wiki/Geoff_Hurst",
+  "checked": true
  },
  {
   "category": "أساطير الكرة",
   "level": 500,
-  "q": "أسطورة الكاميرون اللي سجل في مونديال وعمره 42؟",
-  "answer": "روجيه ميلا",
+  "q": "أسرع هدف بتاريخ كأس العالم جا قبل لا تمر 11 ثانية. لأي منتخب؟",
+  "answer": "تركيا",
   "wrong": [
-   "إيتو",
-   "أومام بيك",
-   "نكونو"
+   "البرازيل",
+   "كوريا الجنوبية",
+   "إنجلترا"
   ],
-  "source": "https://en.wikipedia.org/wiki/Roger_Milla",
-  "checked": true,
-  "picture": {
-   "file": "Milla2008cropped.jpg",
-   "licence": "CC BY-SA 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Milla2008cropped.jpg/500px-Milla2008cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Milla2008cropped.jpg",
-   "clue": false
-  }
+  "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+  "checked": true
  },
  {
   "category": "أساطير الكرة",
   "level": 500,
-  "q": "ثلاثة بس فازوا بالمونديال لاعبين ومدربين: زاغالو وبيكنباور ومين؟",
-  "answer": "ديشامب",
+  "q": "وش المنتخب اللي وصل نهائي المونديال ثلاث مرات وما أخذه ولا مرة؟",
+  "answer": "هولندا",
   "wrong": [
-   "ليبي",
-   "ديل بوسكي",
-   "سكالوني"
+   "المجر",
+   "السويد",
+   "البرتغال"
   ],
-  "source": "https://en.wikipedia.org/wiki/Didier_Deschamps",
-  "checked": true,
-  "picture": {
-   "file": "Didier_Deschamps_France_v_Senegal_16_June_2026-519_(cropped).jpg",
-   "licence": "CC BY-SA 4.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Didier_Deschamps_France_v_Senegal_16_June_2026-519_%28cropped%29.jpg/500px-Didier_Deschamps_France_v_Senegal_16_June_2026-519_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Didier_Deschamps_France_v_Senegal_16_June_2026-519_(cropped).jpg",
-   "clue": false
-  }
+  "source": "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 500,
+  "q": "البطاقة الصفراء والحمراء، صاحب الفكرة استوحاها من إيش؟",
+  "answer": "إشارة المرور",
+  "wrong": [
+   "ألوان علم بلده",
+   "ورق اللعب",
+   "أقلام المعلم"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ken_Aston",
+  "checked": true
+ },
+ {
+  "category": "أساطير الكرة",
+  "level": 500,
+  "q": "كأس العالم الأولى انسرقت في إنجلترا سنة 1966. مين لقاها؟",
+  "answer": "كلب",
+  "wrong": [
+   "شرطي",
+   "عامل نظافة",
+   "حارس مرمى"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pickles_%28dog%29",
+  "checked": true
  },
  {
   "category": "قصص الأنبياء",
   "level": 100,
-  "q": "أي نبي ابتلعه الحوت؟",
+  "q": "مين أنا؟ غادرت قومي وأنا مغاضب، وركبت السفينة، وناديت ربي في الظلمات.",
   "answer": "يونس",
   "wrong": [
    "موسى",
    "أيوب",
    "نوح"
   ],
-  "source": "https://quran.com/37/142",
+  "source": "https://quran.com/21/87",
   "checked": true
  },
  {
@@ -1285,7 +1236,7 @@
  {
   "category": "قصص الأنبياء",
   "level": 100,
-  "q": "أي نبي ألقاه قومه في النار وصارت عليه برد وسلام؟",
+  "q": "مين أنا؟ رموني قومي في النار، فصارت عليّ برد وسلام.",
   "answer": "إبراهيم",
   "wrong": [
    "إسماعيل",
@@ -1298,20 +1249,7 @@
  {
   "category": "قصص الأنبياء",
   "level": 100,
-  "q": "أي نبي ألقاه إخوته في البير؟",
-  "answer": "يوسف",
-  "wrong": [
-   "يعقوب",
-   "داود",
-   "إسحاق"
-  ],
-  "source": "https://quran.com/12/15",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 100,
-  "q": "مين النبي اللي كلّمه الله وشقّ له البحر بعصاه؟",
+  "q": "مين أنا؟ ضربت البحر بعصاي فانفلق.",
   "answer": "موسى",
   "wrong": [
    "عيسى",
@@ -1350,27 +1288,7 @@
  {
   "category": "قصص الأنبياء",
   "level": 100,
-  "q": "أي طير جاب لسليمان خبر مملكة سبأ؟",
-  "answer": "الهدهد",
-  "wrong": [
-   "الغراب",
-   "الحمام",
-   "الصقر"
-  ],
-  "source": "https://quran.com/27/20",
-  "checked": true,
-  "picture": {
-   "file": "Upupa_epops_Madrid_01.jpg",
-   "licence": "CC BY-SA 2.5",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Upupa_epops_Madrid_01.jpg/500px-Upupa_epops_Madrid_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Upupa_epops_Madrid_01.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 200,
-  "q": "أي نبي كانت معجزته الناقة؟",
+  "q": "مين أنا؟ أرسلني الله لثمود، وآيتي ناقة.",
   "answer": "صالح",
   "wrong": [
    "هود",
@@ -1378,34 +1296,20 @@
    "لوط"
   ],
   "source": "https://quran.com/7/73",
-  "checked": true,
-  "picture": {
-   "file": "07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
-   "licence": "CC BY-SA 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/07._Camel_Profile%2C_near_Silverton%2C_NSW%2C_07.07.2007.jpg/500px-07._Camel_Profile%2C_near_Silverton%2C_NSW%2C_07.07.2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
-   "clue": false
-  }
+  "checked": true
  },
  {
   "category": "قصص الأنبياء",
-  "level": 200,
-  "q": "أي نبي كان يفهم لغة الطير والنمل؟",
-  "answer": "سليمان",
+  "level": 100,
+  "q": "مين أنا؟ يضرب الناس المثل بصبري على المرض.",
+  "answer": "أيوب",
   "wrong": [
-   "داود",
-   "إدريس",
-   "يونس"
+   "يعقوب",
+   "يونس",
+   "زكريا"
   ],
-  "source": "https://quran.com/27/16",
-  "checked": true,
-  "picture": {
-   "file": "Red_Ant_-_March_2025.jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Red_Ant_-_March_2025.jpg/500px-Red_Ant_-_March_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg",
-   "clue": false
-  }
+  "source": "https://quran.com/38/44",
+  "checked": true
  },
  {
   "category": "قصص الأنبياء",
@@ -1418,39 +1322,6 @@
    "ذو الكفل"
   ],
   "source": "https://quran.com/34/10",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 200,
-  "q": "مين بنى قواعد البيت الحرام مع أبيه إبراهيم؟",
-  "answer": "إسماعيل",
-  "wrong": [
-   "إسحاق",
-   "يعقوب",
-   "لوط"
-  ],
-  "source": "https://quran.com/2/127",
-  "checked": true,
-  "picture": {
-   "file": "The_Ka'ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg/500px-The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg",
-   "clue": false
-  }
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 200,
-  "q": "أي نبي يُضرب به المثل في الصبر على المرض؟",
-  "answer": "أيوب",
-  "wrong": [
-   "يعقوب",
-   "يونس",
-   "زكريا"
-  ],
-  "source": "https://quran.com/38/44",
   "checked": true
  },
  {
@@ -1469,45 +1340,6 @@
  {
   "category": "قصص الأنبياء",
   "level": 200,
-  "q": "على أي جبل استوت سفينة نوح؟",
-  "answer": "الجودي",
-  "wrong": [
-   "الطور",
-   "أحد",
-   "عرفات"
-  ],
-  "source": "https://quran.com/11/44",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 200,
-  "q": "وش الشي اللي أرسله يوسف عشان يرتد بصر أبوه؟",
-  "answer": "قميصه",
-  "wrong": [
-   "خاتمه",
-   "عصاه",
-   "صواع الملك"
-  ],
-  "source": "https://quran.com/12/93",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 300,
-  "q": "أي نبي أُرسل إلى أهل مدين وحذّرهم من الغش في الميزان؟",
-  "answer": "شعيب",
-  "wrong": [
-   "هود",
-   "صالح",
-   "لوط"
-  ],
-  "source": "https://quran.com/11/84",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 300,
   "q": "قوم ثمود كانوا ينحتون بيوتهم في الجبال، من نبيهم؟",
   "answer": "صالح",
   "wrong": [
@@ -1520,7 +1352,7 @@
  },
  {
   "category": "قصص الأنبياء",
-  "level": 300,
+  "level": 200,
   "q": "أي طير بعثه الله يعلّم ابن آدم كيف يدفن أخاه؟",
   "answer": "الغراب",
   "wrong": [
@@ -1529,18 +1361,11 @@
    "النسر"
   ],
   "source": "https://quran.com/5/31",
-  "checked": true,
-  "picture": {
-   "file": "Corvus_corone_-near_Canford_Cliffs,_Poole,_England-8.jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Corvus_corone_-near_Canford_Cliffs%2C_Poole%2C_England-8.jpg/500px-Corvus_corone_-near_Canford_Cliffs%2C_Poole%2C_England-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-near_Canford_Cliffs,_Poole,_England-8.jpg",
-   "clue": false
-  }
+  "checked": true
  },
  {
   "category": "قصص الأنبياء",
-  "level": 300,
+  "level": 200,
   "q": "مريم عليها السلام، أمرها ربها تهز جذع أي شجرة؟",
   "answer": "النخلة",
   "wrong": [
@@ -1549,14 +1374,59 @@
    "السدر"
   ],
   "source": "https://quran.com/19/25",
-  "checked": true,
-  "picture": {
-   "file": "Dates005.jpg",
-   "licence": "CC BY-SA 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dates005.jpg/500px-Dates005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dates005.jpg",
-   "clue": false
-  }
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 200,
+  "q": "ذو القرنين بنى السد عشان يحمي الناس من مين؟",
+  "answer": "يأجوج ومأجوج",
+  "wrong": [
+   "عاد وإرم",
+   "قوم تبّع",
+   "أصحاب الرس"
+  ],
+  "source": "https://quran.com/18/94",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 200,
+  "q": "وش صنع السامري لقوم موسى وعبدوه؟",
+  "answer": "عجل له خوار",
+  "wrong": [
+   "صنم من حجر",
+   "حية من نحاس",
+   "تمثال ناقة"
+  ],
+  "source": "https://quran.com/20/88",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 200,
+  "q": "مين الغني من قوم موسى اللي خسف الله به وبداره الأرض؟",
+  "answer": "قارون",
+  "wrong": [
+   "هامان",
+   "السامري",
+   "جالوت"
+  ],
+  "source": "https://quran.com/28/81",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 300,
+  "q": "مين أنا؟ أرسلني الله لأهل مدين، ونهيتهم عن الغش في المكيال والميزان.",
+  "answer": "شعيب",
+  "wrong": [
+   "هود",
+   "صالح",
+   "لوط"
+  ],
+  "source": "https://quran.com/11/84",
+  "checked": true
  },
  {
   "category": "قصص الأنبياء",
@@ -1573,7 +1443,7 @@
  },
  {
   "category": "قصص الأنبياء",
-  "level": 400,
+  "level": 300,
   "q": "وش أنبت الله على يونس لما خرج من بطن الحوت؟",
   "answer": "شجرة يقطين (قرع)",
   "wrong": [
@@ -1582,78 +1452,71 @@
    "كرمة عنب"
   ],
   "source": "https://quran.com/37/146",
-  "checked": true,
-  "picture": {
-   "file": "Courge_encore_verte.jpg",
-   "licence": "CC BY-SA 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Courge_encore_verte.jpg/500px-Courge_encore_verte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Courge_encore_verte.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 300,
-  "q": "ذو القرنين بنى السد عشان يحمي الناس من مين؟",
-  "answer": "يأجوج ومأجوج",
-  "wrong": [
-   "عاد وإرم",
-   "قوم تبّع",
-   "أصحاب الرس"
-  ],
-  "source": "https://quran.com/18/94",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 400,
-  "q": "وش الأكل اللي قدّمه إبراهيم لضيوفه من الملائكة؟",
-  "answer": "عجل حنيذ (مشوي)",
-  "wrong": [
-   "تمر ولبن",
-   "خبز وعسل",
-   "كبش"
-  ],
-  "source": "https://quran.com/11/69",
   "checked": true
  },
  {
   "category": "قصص الأنبياء",
   "level": 300,
-  "q": "كم سنة لبث نوح في قومه يدعوهم؟",
-  "answer": "950 سنة",
+  "q": "أصحاب الكهف كم لبثوا في كهفهم حسب الآية؟",
+  "answer": "300 سنة وزادوا تسع",
   "wrong": [
-   "500 سنة",
-   "300 سنة",
-   "1200 سنة"
+   "100 سنة",
+   "250 سنة",
+   "500 سنة"
   ],
-  "source": "https://quran.com/29/14",
+  "source": "https://quran.com/18/25",
   "checked": true
  },
  {
   "category": "قصص الأنبياء",
-  "level": 400,
-  "q": "في رؤيا يوسف، وش اللي شافه يسجد له مع الشمس والقمر؟",
-  "answer": "11 كوكب",
+  "level": 300,
+  "q": "صح ولا غلط: ابن نوح لحق السفينة في آخر لحظة.",
+  "answer": "غلط، لجأ للجبل وغرق",
   "wrong": [
-   "7 بقرات",
-   "12 نجمة",
-   "7 سنابل"
+   "صح، وركب مع أبوه",
+   "غلط، سافر قبل الطوفان",
+   "صح، بعد ما دعا له أبوه"
   ],
-  "source": "https://quran.com/12/4",
+  "source": "https://quran.com/11/43",
   "checked": true
  },
  {
   "category": "قصص الأنبياء",
-  "level": 400,
-  "q": "أي سورة فيها قصة أصحاب الكهف؟",
-  "answer": "الكهف",
+  "level": 300,
+  "q": "مين أنا؟ جاني ضيوف، فجاني قومي يهرعون، وخفت على ضيوفي.",
+  "answer": "لوط",
   "wrong": [
-   "مريم",
-   "الأنبياء",
-   "القصص"
+   "إبراهيم",
+   "صالح",
+   "شعيب"
   ],
-  "source": "https://quran.com/18/9",
+  "source": "https://quran.com/11/77",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 300,
+  "q": "رتّبهم حسب الزمن، من الأقدم:",
+  "answer": "نوح، إبراهيم، موسى، عيسى",
+  "wrong": [
+   "إبراهيم، نوح، موسى، عيسى",
+   "نوح، موسى، إبراهيم، عيسى",
+   "نوح، إبراهيم، عيسى، موسى"
+  ],
+  "source": "https://quran.com/33/7",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 300,
+  "q": "مين أنا؟ القرآن وصفني بأني «أوّاب»، وكانت الجبال تسبّح معي.",
+  "answer": "داود",
+  "wrong": [
+   "سليمان",
+   "يونس",
+   "أيوب"
+  ],
+  "source": "https://quran.com/38/17",
   "checked": true
  },
  {
@@ -1671,7 +1534,7 @@
  },
  {
   "category": "قصص الأنبياء",
-  "level": 500,
+  "level": 400,
   "q": "من هو النبي اللي ذكر القرآن إن اسمه لم يُسمَّ به أحد من قبل؟",
   "answer": "يحيى",
   "wrong": [
@@ -1680,19 +1543,6 @@
    "إلياس"
   ],
   "source": "https://quran.com/19/7",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 400,
-  "q": "كم بقرة سمينة شاف ملك مصر في منامه؟",
-  "answer": "سبع",
-  "wrong": [
-   "عشر",
-   "أربع",
-   "إحدى عشرة"
-  ],
-  "source": "https://quran.com/12/43",
   "checked": true
  },
  {
@@ -1711,19 +1561,6 @@
  {
   "category": "قصص الأنبياء",
   "level": 400,
-  "q": "وش أُلقي في اليمّ وهو رضيع داخل تابوت؟",
-  "answer": "موسى",
-  "wrong": [
-   "يوسف",
-   "إسماعيل",
-   "عيسى"
-  ],
-  "source": "https://quran.com/20/39",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 500,
   "q": "مين قال لإخوته «لا تثريب عليكم اليوم»؟",
   "answer": "يوسف",
   "wrong": [
@@ -1736,20 +1573,7 @@
  },
  {
   "category": "قصص الأنبياء",
-  "level": 500,
-  "q": "مين الصحابي الوحيد اللي انذكر اسمه في القرآن؟",
-  "answer": "زيد",
-  "wrong": [
-   "أبو بكر",
-   "عمر",
-   "علي"
-  ],
-  "source": "https://quran.com/33/37",
-  "checked": true
- },
- {
-  "category": "قصص الأنبياء",
-  "level": 500,
+  "level": 400,
   "q": "وين كان موسى لما ناداه ربه وقال له «اخلع نعليك»؟",
   "answer": "بالوادي المقدس طوى",
   "wrong": [
@@ -1762,15 +1586,41 @@
  },
  {
   "category": "قصص الأنبياء",
-  "level": 500,
-  "q": "أصحاب الكهف كم لبثوا في كهفهم حسب الآية؟",
-  "answer": "300 سنة وزادوا تسع",
+  "level": 400,
+  "q": "مين أنا؟ أخوي قال عني إني أفصح منه لسانًا، وطلب أكون معه.",
+  "answer": "هارون",
   "wrong": [
-   "100 سنة",
-   "250 سنة",
-   "500 سنة"
+   "يوشع",
+   "بنيامين",
+   "إسماعيل"
   ],
-  "source": "https://quran.com/18/25",
+  "source": "https://quran.com/28/34",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 400,
+  "q": "وش المشترك اللي ذكره القرآن بين آدم وعيسى؟",
+  "answer": "الله خلقهم بدون أب",
+  "wrong": [
+   "الاثنين بنوا الكعبة",
+   "الاثنين ركبوا السفينة",
+   "الاثنين ابتلعهم الحوت"
+  ],
+  "source": "https://quran.com/3/59",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 400,
+  "q": "وش الغريب؟ قميص يوسف ظهر في هالمواقف إلا واحد:",
+  "answer": "لما لبسه الملك",
+  "wrong": [
+   "لما جابوه بدم كذب",
+   "لما انقدّ من دبر",
+   "لما رجع البصر لأبوه"
+  ],
+  "source": "https://quran.com/12/18",
   "checked": true
  },
  {
@@ -1789,66 +1639,111 @@
  {
   "category": "قصص الأنبياء",
   "level": 500,
-  "q": "وش صنع السامري لقوم موسى وعبدوه؟",
-  "answer": "عجل له خوار",
+  "q": "إبراهيم سأل ربه كيف يحيي الموتى. كم طير أمره ياخذ؟",
+  "answer": "أربعة",
   "wrong": [
-   "صنم من حجر",
-   "حية من نحاس",
-   "تمثال ناقة"
+   "سبعة",
+   "اثنين",
+   "ثلاثة"
   ],
-  "source": "https://quran.com/20/88",
+  "source": "https://quran.com/2/260",
   "checked": true
  },
  {
   "category": "قصص الأنبياء",
   "level": 500,
-  "q": "أي نبي قال: «رب إني وهن العظم مني واشتعل الرأس شيباً»؟",
-  "answer": "زكريا",
+  "q": "وش الغريب؟ واحد منهم ما ذُكر اسمه في القرآن:",
+  "answer": "الخضر",
   "wrong": [
-   "إبراهيم",
-   "يعقوب",
-   "أيوب"
+   "اليسع",
+   "ذو الكفل",
+   "إدريس"
   ],
-  "source": "https://quran.com/19/4",
+  "source": "https://quran.com/38/48",
   "checked": true
  },
  {
   "category": "قصص الأنبياء",
-  "level": 300,
-  "q": "مين الغني من قوم موسى اللي خسف الله به وبداره الأرض؟",
-  "answer": "قارون",
+  "level": 500,
+  "q": "النملة حذّرت قومها من سليمان وجنوده، وعذرتهم بأي كلمتين؟",
+  "answer": "لا يشعرون",
   "wrong": [
-   "هامان",
-   "السامري",
-   "جالوت"
+   "لا يعلمون",
+   "لا يبصرون",
+   "لا يسمعون"
   ],
-  "source": "https://quran.com/28/81",
+  "source": "https://quran.com/27/18",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 500,
+  "q": "مين اللي دعا: «ربِّ لا تذرني فردًا»؟",
+  "answer": "زكريا",
+  "wrong": [
+   "إبراهيم",
+   "أيوب",
+   "نوح"
+  ],
+  "source": "https://quran.com/21/89",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 500,
+  "q": "مين النبي اللي قيل له: «خذ الكتاب بقوة»؟",
+  "answer": "يحيى",
+  "wrong": [
+   "موسى",
+   "عيسى",
+   "داود"
+  ],
+  "source": "https://quran.com/19/12",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 500,
+  "q": "صح ولا غلط: جسد فرعون ضاع في البحر وما أحد شافه.",
+  "answer": "غلط، الله نجّاه ببدنه ليكون آية",
+  "wrong": [
+   "صح، ابتلعه البحر",
+   "صح، أكله الحوت",
+   "غلط، رجع حي لقصره"
+  ],
+  "source": "https://quran.com/10/92",
+  "checked": true
+ },
+ {
+  "category": "قصص الأنبياء",
+  "level": 500,
+  "q": "في سورة يس، أهل القرية جاهم كم رسول؟",
+  "answer": "ثلاثة",
+  "wrong": [
+   "واحد",
+   "اثنين",
+   "أربعة"
+  ],
+  "source": "https://quran.com/36/14",
   "checked": true
  },
  {
   "category": "فضاء",
   "level": 100,
-  "q": "وش أقرب نجم للأرض؟",
-  "answer": "الشمس",
+  "q": "صح ولا غلط: أقرب نجم لنا هو النجم القطبي.",
+  "answer": "غلط، أقرب نجم هو الشمس",
   "wrong": [
-   "النجم القطبي",
-   "الزهرة",
-   "سهيل"
+   "صح، القطبي",
+   "غلط، أقرب نجم سهيل",
+   "غلط، أقرب نجم الزهرة"
   ],
   "source": "https://en.wikipedia.org/wiki/Sun",
-  "checked": true,
-  "picture": {
-   "file": "The_Sun_in_white_light.jpg",
-   "licence": "CC BY-SA 4.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/500px-The_Sun_in_white_light.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
-   "clue": false
-  }
+  "checked": true
  },
  {
   "category": "فضاء",
   "level": 100,
-  "q": "وش الكوكب اللي حوله حلقات مشهورة؟",
+  "q": "مين أنا؟ كوكب، وأشهر شي فيني الحلقات اللي حولي.",
   "answer": "زحل",
   "wrong": [
    "المريخ",
@@ -1856,14 +1751,7 @@
    "الزهرة"
   ],
   "source": "https://en.wikipedia.org/wiki/Saturn",
-  "checked": true,
-  "picture": {
-   "file": "Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/500px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
-   "clue": false
-  }
+  "checked": true
  },
  {
   "category": "فضاء",
@@ -1888,60 +1776,14 @@
  {
   "category": "فضاء",
   "level": 100,
-  "q": "ليش نشوف القمر منوّر بالليل؟",
-  "answer": "يعكس نور الشمس",
-  "wrong": [
-   "يطلع نور من داخله",
-   "تنوّره أنوار الأرض",
-   "فيه براكين شغالة"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Moon",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 100,
-  "q": "مين أول إنسان مشى على القمر؟",
-  "answer": "نيل أرمسترونغ",
-  "wrong": [
-   "يوري غاغارين",
-   "بز ألدرين",
-   "سلطان بن سلمان"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Neil_Armstrong",
-  "checked": true,
-  "picture": {
-   "file": "Neil_Armstrong_pose.jpg",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/500px-Neil_Armstrong_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 100,
   "q": "وش اسم المجرة اللي إحنا فيها؟",
   "answer": "درب التبانة",
   "wrong": [
    "أندروميدا",
-   "المرأة المسلسلة",
+   "المثلث",
    "سحابة ماجلان"
   ],
   "source": "https://en.wikipedia.org/wiki/Milky_Way",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 200,
-  "q": "أي كوكب يبان لنا نجمة لامعة ويسمونه «نجمة الصبح»؟",
-  "answer": "الزهرة",
-  "wrong": [
-   "عطارد",
-   "المريخ",
-   "المشتري"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Venus",
   "checked": true
  },
  {
@@ -1959,26 +1801,6 @@
  },
  {
   "category": "فضاء",
-  "level": 200,
-  "q": "ليش كوكب المريخ لونه أحمر؟",
-  "answer": "صدأ الحديد",
-  "wrong": [
-   "البراكين المشتعلة",
-   "رمل مرجاني",
-   "غيوم حمراء"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Mars",
-  "checked": true,
-  "picture": {
-   "file": "Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/500px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
   "level": 100,
   "q": "وش أقرب كوكب للشمس؟",
   "answer": "عطارد",
@@ -1992,7 +1814,7 @@
  },
  {
   "category": "فضاء",
-  "level": 200,
+  "level": 100,
   "q": "مين أول إنسان طلع للفضاء؟",
   "answer": "يوري غاغارين",
   "wrong": [
@@ -2012,8 +1834,21 @@
  },
  {
   "category": "فضاء",
+  "level": 100,
+  "q": "وش اسم وكالة الفضاء الأمريكية؟",
+  "answer": "ناسا",
+  "wrong": [
+   "سبيس إكس",
+   "إيسا",
+   "روسكوزموس"
+  ],
+  "source": "https://en.wikipedia.org/wiki/NASA",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
   "level": 200,
-  "q": "أي كوكب أحرّ من غيره في المجموعة الشمسية؟",
+  "q": "أي كوكب يبان لنا نجمة لامعة ويسمونه «نجمة الصبح»؟",
   "answer": "الزهرة",
   "wrong": [
    "عطارد",
@@ -2021,47 +1856,7 @@
    "المشتري"
   ],
   "source": "https://en.wikipedia.org/wiki/Venus",
-  "checked": true,
-  "picture": {
-   "file": "Venus_Mariner_10_true_color.png",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Venus_Mariner_10_true_color.png/500px-Venus_Mariner_10_true_color.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 200,
-  "q": "وش اسم مسبار الإمارات اللي وصل المريخ؟",
-  "answer": "الأمل",
-  "wrong": [
-   "خليفة",
-   "راشد",
-   "زايد"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission",
   "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 200,
-  "q": "البقعة اللي بالصورة عاصفة عمرها مئات السنين، على أي كوكب؟",
-  "answer": "المشتري",
-  "wrong": [
-   "المريخ",
-   "زحل",
-   "نبتون"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Great_Red_Spot",
-  "checked": true,
-  "picture": {
-   "file": "Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_(49803032983).png",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_%2849803032983%29.png/500px-Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_%2849803032983%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_(49803032983).png",
-   "clue": true
-  }
  },
  {
   "category": "فضاء",
@@ -2091,6 +1886,112 @@
  },
  {
   "category": "فضاء",
+  "level": 200,
+  "q": "أي تلسكوب أطلقوه 2021 عشان يشوف أبعد بالأشعة تحت الحمراء؟",
+  "answer": "جيمس ويب",
+  "wrong": [
+   "هابل",
+   "كبلر",
+   "سبيتزر"
+  ],
+  "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+  "checked": true,
+  "picture": {
+   "file": "JWST_spacecraft_model_3.png",
+   "licence": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/JWST_spacecraft_model_3.png/500px-JWST_spacecraft_model_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png",
+   "clue": false
+  }
+ },
+ {
+  "category": "فضاء",
+  "level": 200,
+  "q": "صح ولا غلط: بلوتو لا يزال الكوكب التاسع.",
+  "answer": "غلط، صار كوكب قزم",
+  "wrong": [
+   "صح، ما تغير شي",
+   "غلط، صار قمر",
+   "غلط، صار مذنب"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Pluto",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 200,
+  "q": "وش اسم أول قمر صناعي طلع للفضاء؟",
+  "answer": "سبوتنيك",
+  "wrong": [
+   "أبولو",
+   "عربسات",
+   "فوياجر"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+  "checked": true,
+  "picture": {
+   "file": "Первый_в_мире_искусственный_спутник_Земли.jpg",
+   "licence": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg/500px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "فضاء",
+  "level": 200,
+  "q": "وش اسم أول كلبة دارت حول الأرض؟",
+  "answer": "لايكا",
+  "wrong": [
+   "بيلكا",
+   "ستريلكا",
+   "فيليسيت"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laika",
+  "checked": true,
+  "picture": {
+   "file": "Laika_in_1957.jpg",
+   "licence": "CC BY 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Laika_in_1957.jpg/500px-Laika_in_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Laika_in_1957.jpg",
+   "clue": false
+  }
+ },
+ {
+  "category": "فضاء",
+  "level": 200,
+  "q": "النجم لما ينفجر بنهاية عمره بانفجار هائل نسميه؟",
+  "answer": "سوبرنوفا",
+  "wrong": [
+   "ثقب دودي",
+   "نيزك",
+   "سديم"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Supernova",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 300,
+  "q": "البقعة اللي بالصورة عاصفة عمرها مئات السنين، على أي كوكب؟",
+  "answer": "المشتري",
+  "wrong": [
+   "المريخ",
+   "زحل",
+   "نبتون"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+  "checked": true,
+  "picture": {
+   "file": "Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_(49803032983).png",
+   "licence": "CC BY 2.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_%2849803032983%29.png/500px-Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_%2849803032983%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_(49803032983).png",
+   "clue": true
+  }
+ },
+ {
+  "category": "فضاء",
   "level": 300,
   "q": "المذنب اللي بالصورة يرجع لنا كل 76 سنة تقريبًا، وش اسمه؟",
   "answer": "هالي",
@@ -2112,47 +2013,7 @@
  {
   "category": "فضاء",
   "level": 300,
-  "q": "أي تلسكوب أطلقوه 2021 عشان يشوف أبعد بالأشعة تحت الحمراء؟",
-  "answer": "جيمس ويب",
-  "wrong": [
-   "هابل",
-   "كبلر",
-   "سبيتزر"
-  ],
-  "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
-  "checked": true,
-  "picture": {
-   "file": "JWST_spacecraft_model_3.png",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/JWST_spacecraft_model_3.png/500px-JWST_spacecraft_model_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 300,
-  "q": "وش أكبر أقمار المجموعة الشمسية؟",
-  "answer": "غانيميد",
-  "wrong": [
-   "تيتان",
-   "قمرنا",
-   "يوروبا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Ganymede_%28moon%29",
-  "checked": true,
-  "picture": {
-   "file": "Ganymede_-_Perijove_34_Composite.png",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ganymede_-_Perijove_34_Composite.png/500px-Ganymede_-_Perijove_34_Composite.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 300,
-  "q": "أي كوكب «نايم على جنبه» وهو يدور؟",
+  "q": "مين أنا؟ كوكب أدور حول الشمس وأنا نايم على جنبي.",
   "answer": "أورانوس",
   "wrong": [
    "نبتون",
@@ -2160,14 +2021,7 @@
    "عطارد"
   ],
   "source": "https://en.wikipedia.org/wiki/Uranus",
-  "checked": true,
-  "picture": {
-   "file": "Uranus_Voyager2_color_calibrated.png",
-   "licence": "CC0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Uranus_Voyager2_color_calibrated.png/500px-Uranus_Voyager2_color_calibrated.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
-   "clue": false
-  }
+  "checked": true
  },
  {
   "category": "فضاء",
@@ -2192,26 +2046,6 @@
  {
   "category": "فضاء",
   "level": 300,
-  "q": "بلوتو صار يصنفونه وش من 2006؟",
-  "answer": "كوكب قزم",
-  "wrong": [
-   "كويكب",
-   "قمر",
-   "مذنب"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Pluto",
-  "checked": true,
-  "picture": {
-   "file": "Pluto_in_True_Color_-_High-Res.png",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/500px-Pluto_in_True_Color_-_High-Res.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 300,
   "q": "حزام الكويكبات الرئيسي يقع بين أي كوكبين؟",
   "answer": "المريخ والمشتري",
   "wrong": [
@@ -2225,39 +2059,6 @@
  {
   "category": "فضاء",
   "level": 300,
-  "q": "وش اسم أول قمر صناعي طلع للفضاء؟",
-  "answer": "سبوتنيك",
-  "wrong": [
-   "أبولو",
-   "عربسات",
-   "فوياجر"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Sputnik_1",
-  "checked": true,
-  "picture": {
-   "file": "Первый_в_мире_искусственный_спутник_Земли.jpg",
-   "licence": "CC BY-SA 3.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg/500px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 400,
-  "q": "اليوم على أي كوكب أطول من سنته؟",
-  "answer": "الزهرة",
-  "wrong": [
-   "عطارد",
-   "المريخ",
-   "أورانوس"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Venus",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 400,
   "q": "هالكرة البرتقالية قمر، وعليه بحيرات ميثان. وش اسمه؟",
   "answer": "تيتان",
   "wrong": [
@@ -2274,6 +2075,32 @@
    "page": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg",
    "clue": true
   }
+ },
+ {
+  "category": "فضاء",
+  "level": 300,
+  "q": "مين أنا؟ رحلة للقمر، اشتهرت بجملة «هيوستن، عندنا مشكلة».",
+  "answer": "أبولو 13",
+  "wrong": [
+   "أبولو 11",
+   "أبولو 7",
+   "أبولو 17"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Apollo_13",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 300,
+  "q": "وش المشترك بين سهيل والشِّعرى والشمس؟",
+  "answer": "كلها نجوم",
+  "wrong": [
+   "كلها كواكب",
+   "كلها أقمار",
+   "كلها مذنبات"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Canopus",
+  "checked": true
  },
  {
   "category": "فضاء",
@@ -2338,85 +2165,6 @@
  {
   "category": "فضاء",
   "level": 400,
-  "q": "وش اسم أول كلبة دارت حول الأرض؟",
-  "answer": "لايكا",
-  "wrong": [
-   "بيلكا",
-   "ستريلكا",
-   "فيليسيت"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Laika",
-  "checked": true,
-  "picture": {
-   "file": "Laika_in_1957.jpg",
-   "licence": "CC BY 4.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Laika_in_1957.jpg/500px-Laika_in_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Laika_in_1957.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "فضاء",
-  "level": 400,
-  "q": "النجم لما ينفجر بنهاية عمره بانفجار هائل نسميه؟",
-  "answer": "سوبرنوفا",
-  "wrong": [
-   "ثقب دودي",
-   "نيزك",
-   "سديم"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Supernova",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 400,
-  "q": "هذا قمر للمشتري، يشكّون إن تحت جليده محيط موية. وش اسمه؟",
-  "answer": "يوروبا",
-  "wrong": [
-   "آيو",
-   "غانيميد",
-   "كاليستو"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
-  "checked": true,
-  "picture": {
-   "file": "Europa_-_Perijove_45_(cropped).png",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Europa_-_Perijove_45_%28cropped%29.png/500px-Europa_-_Perijove_45_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png",
-   "clue": true
-  }
- },
- {
-  "category": "فضاء",
-  "level": 500,
-  "q": "أقمار المريخ اثنين، واحد «ديموس» والثاني؟",
-  "answer": "فوبوس",
-  "wrong": [
-   "تيتان",
-   "تريتون",
-   "شارون"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Phobos_%28moon%29",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 500,
-  "q": "«المريخ فيه غروب الشمس» لونه يميل إلى؟",
-  "answer": "الأزرق",
-  "wrong": [
-   "الأخضر",
-   "البنفسجي",
-   "الأحمر الغامق"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Extraterrestrial_sky",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 500,
   "q": "أي كوكب كثافته أقل من المويه، يعني نظريًا يطفو؟",
   "answer": "زحل",
   "wrong": [
@@ -2429,20 +2177,7 @@
  },
  {
   "category": "فضاء",
-  "level": 500,
-  "q": "آثار أقدام رواد الفضاء على القمر ممكن تبقى ملايين السنين، ليش؟",
-  "answer": "ما فيه هوا يمسحها",
-  "wrong": [
-   "الأرض صخرية",
-   "القمر بارد",
-   "الجاذبية قوية"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Lunar_regolith",
-  "checked": true
- },
- {
-  "category": "فضاء",
-  "level": 500,
+  "level": 400,
   "q": "هذا القمر نفسه اللي تعرفونه… ليش شكله غريب بالصورة؟",
   "answer": "هذا وجهه اللي ما نشوفه من الأرض",
   "wrong": [
@@ -2462,6 +2197,58 @@
  },
  {
   "category": "فضاء",
+  "level": 400,
+  "q": "رتّبها من الأصغر للأكبر:",
+  "answer": "عطارد، المريخ، الزهرة، الأرض",
+  "wrong": [
+   "المريخ، عطارد، الأرض، الزهرة",
+   "عطارد، الزهرة، المريخ، الأرض",
+   "المريخ، عطارد، الزهرة، الأرض"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 400,
+  "q": "وش المشترك بين عطارد والزهرة، وما يشاركهم فيه أي كوكب ثاني؟",
+  "answer": "ما عندهم ولا قمر",
+  "wrong": [
+   "عندهم حلقات",
+   "ما تطلع عليهم الشمس",
+   "أبرد الكواكب"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Venus",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 400,
+  "q": "صح ولا غلط: سور الصين العظيم تشوفه بعينك من القمر.",
+  "answer": "غلط، ما ينشاف",
+  "wrong": [
+   "صح، هو الوحيد اللي ينشاف",
+   "صح، بس بالليل",
+   "غلط، تشوف الأهرامات بس"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 500,
+  "q": "«المريخ فيه غروب الشمس» لونه يميل إلى؟",
+  "answer": "الأزرق",
+  "wrong": [
+   "الأخضر",
+   "البنفسجي",
+   "الأحمر الغامق"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Extraterrestrial_sky",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
   "level": 500,
   "q": "على أي كوكب تهب أسرع رياح في المجموعة الشمسية؟",
   "answer": "نبتون",
@@ -2476,55 +2263,80 @@
  {
   "category": "فضاء",
   "level": 500,
-  "q": "مين العالم المسلم اللي تحمل فوهة على القمر اسم «الهازن» تكريم له؟",
-  "answer": "ابن الهيثم",
+  "q": "صح ولا غلط: رواد الفضاء يرجعون أقصر من قبل.",
+  "answer": "غلط، يطولون شوي في الفضاء",
   "wrong": [
-   "البيروني",
-   "ابن سينا",
-   "الخوارزمي"
+   "صح، يقصرون كم سنتي",
+   "غلط، ما يتغير شي",
+   "صح، ويظل كذا طول عمرهم"
   ],
-  "source": "https://en.wikipedia.org/wiki/Alhazen_%28crater%29",
+  "source": "https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body",
   "checked": true
  },
  {
   "category": "فضاء",
   "level": 500,
-  "q": "«رحلة أبولو» اللي قالوا فيها «هيوستن عندنا مشكلة» رقمها؟",
-  "answer": "13",
+  "q": "وش المشترك بين أغلب أسماء أقمار أورانوس؟",
+  "answer": "شخصيات من الأدب الإنجليزي",
   "wrong": [
-   "11",
-   "7",
-   "17"
+   "أسماء آلهة إغريقية",
+   "أسماء علماء فلك",
+   "أسماء مدن"
   ],
-  "source": "https://en.wikipedia.org/wiki/Apollo_13",
-  "checked": true,
-  "picture": {
-   "file": "Apollo_13-insignia.png",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Apollo_13-insignia.png/500px-Apollo_13-insignia.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Apollo_13-insignia.png",
-   "clue": false
-  }
+  "source": "https://en.wikipedia.org/wiki/Moons_of_Uranus",
+  "checked": true
  },
  {
-  "category": "الرياض",
-  "level": 100,
-  "q": "أي وادي مشهور يمر من وسط الرياض؟",
-  "answer": "وادي حنيفة",
+  "category": "فضاء",
+  "level": 500,
+  "q": "رواد محطة الفضاء، كم مرة تقريبًا تشرق عليهم الشمس في اليوم؟",
+  "answer": "16 مرة",
   "wrong": [
-   "وادي الرمة",
-   "وادي الدواسر",
-   "وادي فاطمة"
+   "مرة وحدة",
+   "مرتين",
+   "48 مرة"
   ],
-  "source": "https://en.wikipedia.org/wiki/Wadi_Hanifa",
-  "checked": true,
-  "picture": {
-   "file": "Wadi_Hanifa.png",
-   "licence": "CC BY-SA 4.0",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Wadi_Hanifa.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Wadi_Hanifa.png",
-   "clue": false
-  }
+  "source": "https://en.wikipedia.org/wiki/International_Space_Station",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 500,
+  "q": "رواد ناسا زرعوا خضرة في المحطة وأكلوها، وصارت خبر عالمي. وش هي؟",
+  "answer": "الخس",
+  "wrong": [
+   "الطماطم",
+   "الخيار",
+   "الجزر"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vegetable_Production_System",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 500,
+  "q": "ذهب خاتمك أقدم من الأرض. العلماء يقولون إنه تكوّن من إيش؟",
+  "answer": "تصادم نجوم ميتة",
+  "wrong": [
+   "براكين الأرض",
+   "أشعة الشمس",
+   "غبار القمر"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Gold",
+  "checked": true
+ },
+ {
+  "category": "فضاء",
+  "level": 500,
+  "q": "مين أنا؟ أول امرأة طلعت للفضاء.",
+  "answer": "فالنتينا تيريشكوفا",
+  "wrong": [
+   "سالي رايد",
+   "سفيتلانا سافيتسكايا",
+   "كريستا ماكوليف"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+  "checked": true
  },
  {
   "category": "الرياض",
@@ -2569,39 +2381,6 @@
  {
   "category": "الرياض",
   "level": 100,
-  "q": "وش اسم مطار الرياض الدولي؟",
-  "answer": "مطار الملك خالد",
-  "wrong": [
-   "مطار الملك عبدالعزيز",
-   "مطار الملك فهد",
-   "مطار الأمير محمد"
-  ],
-  "source": "https://en.wikipedia.org/wiki/King_Khalid_International_Airport",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 100,
-  "q": "الحي التاريخي اللي كان عاصمة الدولة السعودية الأولى، جنب الرياض؟",
-  "answer": "الدرعية",
-  "wrong": [
-   "العيينة",
-   "المجمعة",
-   "شقراء"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Diriyah",
-  "checked": true,
-  "picture": {
-   "file": "Riyadh_Region_-_Ad_Diriyah.svg",
-   "licence": "CC BY-SA 4.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Riyadh_Region_-_Ad_Diriyah.svg/500px-Riyadh_Region_-_Ad_Diriyah.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Region_-_Ad_Diriyah.svg",
-   "clue": false
-  }
- },
- {
-  "category": "الرياض",
-  "level": 100,
   "q": "وش اسم الحي المشهور بالأبراج والمكاتب في قلب الرياض؟",
   "answer": "العليا",
   "wrong": [
@@ -2640,7 +2419,7 @@
  },
  {
   "category": "الرياض",
-  "level": 200,
+  "level": 100,
   "q": "وش اسم الحصن اللي بالصورة، اللي بدأت منه رحلة التوحيد؟",
   "answer": "المصمك",
   "wrong": [
@@ -2660,16 +2439,49 @@
  },
  {
   "category": "الرياض",
-  "level": 200,
-  "q": "المدينة الترفيهية الضخمة اللي تنبني جنوب غرب الرياض؟",
-  "answer": "القدية",
+  "level": 100,
+  "q": "الحي اللي فيه السفارات بالرياض نسميه؟",
+  "answer": "الحي الدبلوماسي",
   "wrong": [
-   "نيوم",
-   "أمالا",
-   "السودة"
+   "حي السفراء",
+   "العليا",
+   "الملز"
   ],
-  "source": "https://en.wikipedia.org/wiki/Qiddiya_City",
+  "source": "https://en.wikipedia.org/wiki/Diplomatic_Quarter_%28Riyadh%29",
   "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 100,
+  "q": "مهرجان التراث الكبير اللي كان ينظمه الحرس الوطني قرب الرياض؟",
+  "answer": "الجنادرية",
+  "wrong": [
+   "سوق عكاظ",
+   "الصياهد",
+   "شتاء طنطورة"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%AF%D8%B1%D9%8A%D8%A9",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 200,
+  "q": "أي وادي مشهور يمر من وسط الرياض؟",
+  "answer": "وادي حنيفة",
+  "wrong": [
+   "وادي الرمة",
+   "وادي الدواسر",
+   "وادي فاطمة"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Wadi_Hanifa",
+  "checked": true,
+  "picture": {
+   "file": "Wadi_Hanifa.png",
+   "licence": "CC BY-SA 4.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Wadi_Hanifa.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wadi_Hanifa.png",
+   "clue": false
+  }
  },
  {
   "category": "الرياض",
@@ -2687,39 +2499,6 @@
  {
   "category": "الرياض",
   "level": 200,
-  "q": "المنطقة اللي فيها حي الطريف المسجل في اليونسكو؟",
-  "answer": "الدرعية",
-  "wrong": [
-   "الديرة",
-   "المربع",
-   "منفوحة"
-  ],
-  "source": "https://en.wikipedia.org/wiki/At-Turaif_District",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 200,
-  "q": "وش سلسلة الجبال أو الحافة الصخرية المشهورة اللي غرب الرياض؟",
-  "answer": "طويق",
-  "wrong": [
-   "السروات",
-   "أجا",
-   "الحجاز"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Tuwaiq",
-  "checked": true,
-  "picture": {
-   "file": "Tuwaiq_Escarpment-14h38m25s-k.jpg",
-   "licence": "Public domain",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Tuwaiq_Escarpment-14h38m25s-k.jpg/500px-Tuwaiq_Escarpment-14h38m25s-k.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tuwaiq_Escarpment-14h38m25s-k.jpg",
-   "clue": false
-  }
- },
- {
-  "category": "الرياض",
-  "level": 200,
   "q": "الجرف العالي المشهور بالمنظر المفتوح، يروحون له كشتة من الرياض، وش يسمونه؟",
   "answer": "نهاية العالم",
   "wrong": [
@@ -2733,7 +2512,7 @@
  {
   "category": "الرياض",
   "level": 200,
-  "q": "أكبر جامعة للبنات في الرياض، باسم؟",
+  "q": "الجامعة اللي باسم أخت الملك عبدالعزيز، وكان ينتخي فيها؟",
   "answer": "الأميرة نورة",
   "wrong": [
    "الأميرة العنود",
@@ -2746,22 +2525,80 @@
  {
   "category": "الرياض",
   "level": 200,
-  "q": "«المتحف الوطني السعودي» داخل أي مركز؟",
-  "answer": "مركز الملك عبدالعزيز التاريخي",
+  "q": "«سوق الزل» في الرياض مشهور بإيش؟",
+  "answer": "الملابس الرجالية التراثية والتحف",
   "wrong": [
-   "مركز الملك فهد الثقافي",
-   "مركز المملكة",
-   "مركز غرناطة"
+   "الذهب",
+   "السمك",
+   "قطع السيارات"
   ],
-  "source": "https://en.wikipedia.org/wiki/National_Museum_of_Saudi_Arabia",
-  "checked": true,
-  "picture": {
-   "file": "National_Museum_Riyadh_(6781666263).jpg",
-   "licence": "CC BY 2.0",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/National_Museum_Riyadh_%286781666263%29.jpg/500px-National_Museum_Riyadh_%286781666263%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:National_Museum_Riyadh_(6781666263).jpg",
-   "clue": false
-  }
+  "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B2%D9%84",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 200,
+  "q": "برج المملكة تملكه شركة أي أمير؟",
+  "answer": "الوليد بن طلال",
+  "wrong": [
+   "سلطان بن سلمان",
+   "عبدالعزيز بن فهد",
+   "خالد الفيصل"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Kingdom_Centre",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 200,
+  "q": "أكبر سباق للخيل في العالم بالجوائز يقام بالرياض، اسمه؟",
+  "answer": "كأس السعودية",
+  "wrong": [
+   "كأس دبي",
+   "كأس الملك",
+   "كأس العلا"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Saudi_Cup",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 200,
+  "q": "لما استرد الملك عبدالعزيز الرياض، مين كان أميرها من جهة ابن رشيد؟",
+  "answer": "عجلان",
+  "wrong": [
+   "عبيد",
+   "سبهان",
+   "طلال"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6_%281902%29",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 300,
+  "q": "المدينة الترفيهية الضخمة اللي تنبني جنوب غرب الرياض؟",
+  "answer": "القدية",
+  "wrong": [
+   "نيوم",
+   "أمالا",
+   "السودة"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Qiddiya_City",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 300,
+  "q": "المنطقة اللي فيها حي الطريف المسجل في اليونسكو؟",
+  "answer": "الدرعية",
+  "wrong": [
+   "الديرة",
+   "المربع",
+   "منفوحة"
+  ],
+  "source": "https://en.wikipedia.org/wiki/At-Turaif_District",
+  "checked": true
  },
  {
   "category": "الرياض",
@@ -2799,19 +2636,6 @@
  {
   "category": "الرياض",
   "level": 300,
-  "q": "الحي اللي فيه السفارات بالرياض نسميه؟",
-  "answer": "الحي الدبلوماسي",
-  "wrong": [
-   "حي السفراء",
-   "العليا",
-   "الملز"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Diplomatic_Quarter_%28Riyadh%29",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 300,
   "q": "أي ملعب هذا اللي سقفه على شكل خيمة؟",
   "answer": "ملعب الملك فهد",
   "wrong": [
@@ -2845,19 +2669,32 @@
  {
   "category": "الرياض",
   "level": 300,
-  "q": "مترو الرياض كم خط فيه؟",
-  "answer": "6",
+  "q": "وش الغريب: العليا، الملز، البطحاء، البلد؟",
+  "answer": "البلد",
   "wrong": [
-   "3",
-   "4",
-   "8"
+   "العليا",
+   "الملز",
+   "البطحاء"
   ],
-  "source": "https://en.wikipedia.org/wiki/Riyadh_Metro",
+  "source": "https://en.wikipedia.org/wiki/Al-Balad%2C_Jeddah",
   "checked": true
  },
  {
   "category": "الرياض",
   "level": 300,
+  "q": "مين أنا؟ حي في الرياض فيني حديقة الحيوان.",
+  "answer": "الملز",
+  "wrong": [
+   "العليا",
+   "السويدي",
+   "النسيم"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D8%B2_%28%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%29",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 400,
   "q": "مين الإمام اللي خلّى الرياض عاصمة للدولة السعودية الثانية؟",
   "answer": "تركي بن عبدالله",
   "wrong": [
@@ -2866,110 +2703,6 @@
    "عبدالرحمن بن فيصل"
   ],
   "source": "https://en.wikipedia.org/wiki/Second_Saudi_state",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 500,
-  "q": "«سوق الزل» في الرياض مشهور بإيش؟",
-  "answer": "الملابس الرجالية التراثية والتحف",
-  "wrong": [
-   "الذهب",
-   "السمك",
-   "قطع السيارات"
-  ],
-  "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B2%D9%84",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 400,
-  "q": "الرياض قديمًا كان اسمها؟",
-  "answer": "حَجْر اليمامة",
-  "wrong": [
-   "يثرب",
-   "هجر",
-   "تيماء"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Riyadh",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 300,
-  "q": "كلمة «رياض» معناها أصلًا؟",
-  "answer": "جمع روضة، أرض خضرا",
-  "wrong": [
-   "الأرض العالية",
-   "ملتقى الطرق",
-   "مكان التمر"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Riyadh",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 400,
-  "q": "برج المملكة تملكه شركة أي أمير؟",
-  "answer": "الوليد بن طلال",
-  "wrong": [
-   "سلطان بن سلمان",
-   "عبدالعزيز بن فهد",
-   "خالد الفيصل"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Kingdom_Centre",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 400,
-  "q": "أول برج ناطحة سحاب في السعودية انبنى في الرياض، وهو؟",
-  "answer": "الفيصلية",
-  "wrong": [
-   "المملكة",
-   "التعاونية",
-   "الإذاعة"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Al_Faisaliah_Tower",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 400,
-  "q": "قبل الملك عبدالعزيز يسترد الرياض، كانت تحت حكم؟",
-  "answer": "آل رشيد",
-  "wrong": [
-   "العثمانيين مباشرة",
-   "الأشراف",
-   "بني خالد"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Battle_of_Riyadh",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 400,
-  "q": "أي قناة أو مشروع أخضر ضخم يوصف بأنه من أكبر حدائق المدن بالعالم، في الرياض؟",
-  "answer": "حديقة الملك سلمان",
-  "wrong": [
-   "حديقة السلام",
-   "منتزه الثمامة",
-   "حديقة الملك عبدالله"
-  ],
-  "source": "https://en.wikipedia.org/wiki/King_Salman_Park",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 400,
-  "q": "وش كان اسم أول سور انهدم عشان تتوسع الرياض؟ يعني الرياض قديمًا كانت محاطة بـ",
-  "answer": "سور من طين",
-  "wrong": [
-   "خندق مويه",
-   "جبال من كل جهة",
-   "غابة نخل مقفلة"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Riyadh",
   "checked": true
  },
  {
@@ -2988,58 +2721,19 @@
  {
   "category": "الرياض",
   "level": 400,
-  "q": "منتزه الملك سلمان بالرياض يبنونه على أرض كانت؟",
-  "answer": "قاعدة ومطار قديم",
+  "q": "أرض حديقة الملك سلمان اليوم، وش كانت قبل؟",
+  "answer": "مطار وقاعدة جوية",
   "wrong": [
    "مزارع نخيل",
-   "حي سكني",
-   "سوق قديم"
+   "سوق مواشي",
+   "مصانع أسمنت"
   ],
   "source": "https://en.wikipedia.org/wiki/King_Salman_Park",
   "checked": true
  },
  {
   "category": "الرياض",
-  "level": 500,
-  "q": "بوابة الرياض القديمة اللي يسمونها «دروازة»، اسمها؟",
-  "answer": "الثميري",
-  "wrong": [
-   "دخنة",
-   "البديعة",
-   "منفوحة"
-  ],
-  "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%AB%D9%85%D9%8A%D8%B1%D9%8A",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 500,
-  "q": "أول سباقات «فورمولا إي» في السعودية كانت وين؟",
-  "answer": "الدرعية",
-  "wrong": [
-   "جدة",
-   "القدية",
-   "العلا"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Diriyah_ePrix",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 500,
-  "q": "باب المصمك الكبير فيه فتحة صغيرة يدخل منها شخص واحد، وش اسمها؟",
-  "answer": "الخوخة",
-  "wrong": [
-   "الروشن",
-   "المزغل",
-   "الدريشة"
-  ],
-  "source": "https://en.wikipedia.org/wiki/Al_Masmak_Palace",
-  "checked": true
- },
- {
-  "category": "الرياض",
-  "level": 500,
+  "level": 400,
   "q": "الشاعر الجاهلي الأعشى يرتبط اسمه بأي بلدة صارت حي في الرياض؟",
   "answer": "منفوحة",
   "wrong": [
@@ -3052,41 +2746,158 @@
  },
  {
   "category": "الرياض",
-  "level": 500,
-  "q": "مهرجان التراث الكبير اللي كان ينظمه الحرس الوطني قرب الرياض؟",
-  "answer": "الجنادرية",
+  "level": 400,
+  "q": "رتّبها من الأقدم: جامعة الملك سعود، مطار الملك خالد، استاد الملك فهد، أول موسم الرياض.",
+  "answer": "الجامعة، المطار، الاستاد، الموسم",
   "wrong": [
-   "سوق عكاظ",
-   "الصياهد",
-   "شتاء طنطورة"
+   "المطار، الجامعة، الاستاد، الموسم",
+   "الجامعة، الاستاد، المطار، الموسم",
+   "الاستاد، الجامعة، المطار، الموسم"
   ],
-  "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%AF%D8%B1%D9%8A%D8%A9",
+  "source": "https://en.wikipedia.org/wiki/King_Saud_University",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 400,
+  "q": "وش الغريب؟ ألوان خطوط مترو الرياض فيها كل هذي إلا:",
+  "answer": "الوردي",
+  "wrong": [
+   "الأزرق",
+   "البنفسجي",
+   "البرتقالي"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 400,
+  "q": "أسرع قطار ملاهي بالعالم انفتح في القدية، واسمه على طير. وش هو؟",
+  "answer": "الصقر",
+  "wrong": [
+   "النسر",
+   "البومة",
+   "الحبارى"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Falcons_Flight",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 400,
+  "q": "وش الغريب: وادي حنيفة، وادي لبن، وادي السلي، وادي الرمة؟",
+  "answer": "وادي الرمة",
+  "wrong": [
+   "وادي حنيفة",
+   "وادي لبن",
+   "وادي السلي"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Wadi_al-Rummah",
   "checked": true
  },
  {
   "category": "الرياض",
   "level": 500,
-  "q": "أكبر سباق للخيل في العالم بالجوائز يقام بالرياض، اسمه؟",
-  "answer": "كأس السعودية",
+  "q": "الرياض قديمًا كان اسمها؟",
+  "answer": "حَجْر اليمامة",
   "wrong": [
-   "كأس دبي",
-   "كأس الملك",
-   "كأس العلا"
+   "يثرب",
+   "هجر",
+   "تيماء"
   ],
-  "source": "https://en.wikipedia.org/wiki/Saudi_Cup",
+  "source": "https://en.wikipedia.org/wiki/Riyadh",
   "checked": true
  },
  {
   "category": "الرياض",
   "level": 500,
-  "q": "لما استرد الملك عبدالعزيز الرياض، مين كان أميرها من جهة ابن رشيد؟",
-  "answer": "عجلان",
+  "q": "«المصمك» مو اسم شخص. وش معنى الكلمة؟",
+  "answer": "البناء السميك المرتفع",
   "wrong": [
-   "عبيد",
-   "سبهان",
-   "طلال"
+   "بيت الوالي",
+   "مخزن السلاح",
+   "الباب الكبير"
   ],
-  "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6_%281902%29",
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D8%B5%D9%85%D9%83",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 500,
+  "q": "مين أنا؟ رحّالة إنجليزي سكنت الرياض، وأسلمت، وتسميت عبدالله.",
+  "answer": "جون فيلبي",
+  "wrong": [
+   "لورانس العرب",
+   "شكسبير",
+   "بلجريف"
+  ],
+  "source": "https://en.wikipedia.org/wiki/St_John_Philby",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 500,
+  "q": "وش المشترك بين «دخنة» و«الثميري» أيام أول؟",
+  "answer": "بوابات في سور الرياض",
+  "wrong": [
+   "أسواق شعبية",
+   "قصور ملكية",
+   "آبار مشهورة"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%AB%D9%85%D9%8A%D8%B1%D9%8A",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 500,
+  "q": "ليش «البطحاء» بوسط الرياض اسمها كذا؟",
+  "answer": "لأنها كانت مجرى وادي",
+  "wrong": [
+   "لأنها أرض صخر أسود",
+   "على اسم أول تاجر فيها",
+   "لأنها كانت مقبرة"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AF%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D8%B7%D8%AD%D8%A7%D8%A1",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 500,
+  "q": "مين أنا؟ ملعب في الرياض، كان اسمي «مرسول بارك».",
+  "answer": "الأول بارك",
+  "wrong": [
+   "المملكة أرينا",
+   "ملعب الملز",
+   "ملعب الملك فهد"
+  ],
+  "source": "https://en.wikipedia.org/wiki/King_Saud_University_Stadium",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 500,
+  "q": "مهرجان الصقور الكبير اللي يعتبر الأكبر بالعالم، يقام وين شمال الرياض؟",
+  "answer": "ملهم",
+  "wrong": [
+   "العيينة",
+   "رماح",
+   "المزاحمية"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D9%84%D9%84%D8%B5%D9%82%D9%88%D8%B1",
+  "checked": true
+ },
+ {
+  "category": "الرياض",
+  "level": 500,
+  "q": "مزاين الإبل الكبير، مهرجان الملك عبدالعزيز، يقام وين؟",
+  "answer": "الصياهد",
+  "wrong": [
+   "الجنادرية",
+   "الثمامة",
+   "الدرعية"
+  ],
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D9%84%D9%84%D8%A5%D8%A8%D9%84",
   "checked": true
  }
 ]

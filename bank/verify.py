@@ -71,10 +71,13 @@ for f in sorted(here.glob("batch*.txt")):
         if len(set(choices)) != 4: problems.append(f"choices not distinct: {q}")
         row = dict(category=cat, level=int(lv), q=q, answer=choices[0], wrong=choices[1:], source="", checked=False)
         try:
-            text, url = source_text(src)
-            row["source"] = url
-            pattern = norm(rest) if src[0] in "qa" else rest
-            row["checked"] = bool(re.search(pattern, norm(text) if src[0] in "qa" else text, re.I | re.S))
+            # "a;;b" = several sources, each with its own evidence; all must be found
+            found_all, url = True, ""
+            for one, ev in zip(src.split(";;"), rest.split(";;")):
+                text, u = source_text(one); url = url or u
+                arabic = one[0] in "qa"
+                found_all &= bool(re.search(norm(ev) if arabic else ev, norm(text) if arabic else text, re.I | re.S))
+            row["source"], row["checked"] = url, found_all and len(src.split(";;")) == len(rest.split(";;"))
             if pic:
                 found = picture(pic.lstrip("?"))
                 if found: row["picture"] = dict(found, clue=pic.startswith("?"))
