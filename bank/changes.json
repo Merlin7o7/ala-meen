@@ -1155,6 +1155,17 @@
   "why": "easier for a Saudi than rated"
  },
  {
+  "kind": "rewritten",
+  "cat": "الرياض",
+  "was": 200,
+  "now": 200,
+  "q": "الحي المالي اللي أبراجه تشبه البلورات، اختصاره؟",
+  "answer": "كافد",
+  "newq": "مين أنا؟ حي أبراجه مثل البلورات، واسمي المختصر أربع حروف.",
+  "newanswer": "كافد",
+  "why": "turned into a clue style"
+ },
+ {
   "kind": "moved",
   "cat": "الرياض",
   "was": 200,

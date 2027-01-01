@@ -173,6 +173,7 @@ N(Y, "500|مزاين الإبل الكبير، مهرجان الملك عبدا�
 R(12, "200|مين أنا؟ بوكيمون ما ورايه إلا النوم، وأسدّ الطريق على الناس.|سنورلاكس|جيغلي باف|سلوبوك|ميوث|e:Snorlax|sleep", FUN)
 R(46, "100|مين أنا؟ مصري، وجمهور ليفربول يغني لي «الملك المصري».|محمد صلاح|محمد النني|رياض محرز|أبو تريكة|e:Mohamed Salah|Egyptian King|e:Mohamed Salah", FUN)
 R(50, "200|مين أنا؟ مهاجم برازيلي، لقبي «الظاهرة».|رونالدو نازاريو|رونالدينيو|أدريانو|روماريو|e:Ronaldo (Brazilian footballer)|(Fen[oô]meno|Phenomenon)|e:Ronaldo (Brazilian footballer)", FUN)
+R(171, "200|مين أنا؟ حي أبراجه مثل البلورات، واسمي المختصر أربع حروف.|كافد|ستك|تداول|ديرة|e:King Abdullah Financial District|KAFD|e:King Abdullah Financial District", FUN)
 # ───────────── apply
 LV = lambda line: int(line.split("|")[0])
 changes, out = [], {}
