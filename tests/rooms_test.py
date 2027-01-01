@@ -28,7 +28,7 @@ with sync_playwright() as p:
     tv.evaluate("localStorage.clear()"); tv.reload()
     def press(text): tv.locator("#screen .act button", has_text=text).first.click(timeout=15000)
     def shot(g, n): g.wait_for_timeout(700); g.screenshot(path=OUT / f"{n}.png")
-    press("مين الأطرش"); tv.locator(".code").wait_for()
+    press("العبوا مين الأطرش"); tv.locator(".code").wait_for()
     code = tv.locator(".code").inner_text(); shot(tv, "01_lobby_empty")
     SIZES = [(390, 844), (360, 800), (430, 932), (375, 667)]
     def phone(i, names):
@@ -41,7 +41,7 @@ with sync_playwright() as p:
         g.click("#join"); g.locator("#help").wait_for(); uids[f"p{i}"] = g.evaluate("Net.uid"); return g
     # two players cannot start مين الأطرش
     phones = [phone(0, [NAMES[0]]), phone(1, [NAMES[1]])]
-    press("يلا نبدأ"); tv.wait_for_timeout(400); check("2 players: game does not start", tv.locator(".code").count() == 1)
+    press("ابدأوا اللعب"); tv.wait_for_timeout(400); check("2 players: game does not start", tv.locator(".code").count() == 1)
     # the rest join; the third phone is shared by two people
     seats_wanted = N
     if N >= 8: phones.append(phone(2, [NAMES[2], NAMES[3]])); i = 4
@@ -52,7 +52,7 @@ with sync_playwright() as p:
     tv.click("#peopleBtn"); tv.locator(f"#people [data-host='{uids['p0']}']").click(); shot(tv, "04_people"); tv.click("#people .close")
     phones[0].locator("#host button[data-i='0']").wait_for(timeout=8000); shot(phones[0], "05_host_phone")
     check("non-host has no host panel", phones[1].locator("#host").is_hidden())
-    phones[0].locator("#host button", has_text="يلا نبدأ").click()
+    phones[0].locator("#host button", has_text="ابدأوا اللعب").click()
     for k in range(6):
         tv.locator("#screen.slide").wait_for(); shot(tv, f"06_slide{k+1}")
         low = tv.evaluate("[...document.querySelectorAll('#screen *')].filter(e=>{const r=e.getBoundingClientRect(); return r.width && (r.top<-2||r.bottom>1082||r.left<-2||r.right>1922)}).length")
@@ -60,7 +60,7 @@ with sync_playwright() as p:
         if k == 0:
             phones[0].locator("#host button", has_text="التالي").click(); tv.wait_for_timeout(300)
         else: press("التالي")
-    press("يلا نجرّب")
+    press("جرّبوا جولة")
 
     def answer(g, text):
         """answer whatever this phone is asking, for every seat on it"""
@@ -79,18 +79,18 @@ with sync_playwright() as p:
             if not g.is_closed(): answer(g, f"جواب {i}")
         tv.locator(".answers").wait_for(timeout=40000)
         if label == "practice": shot(tv, "09_tv_answers")
-        press("نصوّت")
+        press("افتحوا التصويت")
         tv.locator("#screen.waitscreen #chips").wait_for(timeout=15000)
         if label == "practice": shot(phones[1], "10_phone_vote")
         for g in phones:
             if not g.is_closed(): answer(g, "")
         tv.locator(".tally").wait_for(timeout=40000)
         if label == "practice": shot(tv, "11_reveal")
-        press("النقاط"); tv.locator(".ranks").wait_for()
+        press("شوفوا النقاط"); tv.locator(".ranks").wait_for()
         if label in ("practice", "r1"): shot(tv, f"12_standings_{label}")
     t0 = time.time(); play_round("practice"); notes.append(f"practice round {time.time()-t0:.0f}s")
     scores = lambda: tv.evaluate("Object.values(Room.data.scores).reduce((a,b)=>a+b,0)")
-    check("practice does not count", scores() == 0); press("يلا نبدأ الجد")
+    check("practice does not count", scores() == 0); press("ابدأوا الجد")
 
     def drops():
         # two phones press at the same moment, one refreshes mid-question, one locks (closes) and comes back
@@ -105,7 +105,7 @@ with sync_playwright() as p:
         # a late player joins during the round: waits, then plays from the next one
         phones.append(phone(len(phones), ["متأخر"])); check("late player is not asked mid-round", phones[-1].locator("#ans").count() == 0)
     play_round("r1", drops)
-    press("اللي بعده")
+    press("كمّلوا")
     def silent():
         # one phone never answers: the game moves on by itself
         phones[-1].close()
@@ -113,15 +113,15 @@ with sync_playwright() as p:
     t0 = time.time(); play_round("r2", silent); notes.append(f"round with a missing phone {time.time()-t0:.0f}s")
     # the host removes the phone that vanished
     gone = uids[f"p{len(phones)-1}"]; tv.click("#peopleBtn"); tv.locator(f"#people [data-kick='{gone}']").click(); tv.click("#people .close")
-    press("اللي بعده")
+    press("كمّلوا")
     # the TV itself is refreshed in the middle of round 3
     tv.locator("#screen.waitscreen #chips").wait_for(timeout=30000)
-    before = scores(); tv.reload(); press("مين الأطرش"); tv.locator(".code").wait_for(timeout=10000)
+    before = scores(); tv.reload(); press("العبوا مين الأطرش"); tv.locator(".code").wait_for(timeout=10000)
     check("TV refresh keeps the code", tv.locator(".code").inner_text() == code); check("TV refresh keeps scores", scores() == before)
     first = tv.locator("#chips .pchip").count(); tv.wait_for_timeout(3000); now = tv.locator("#chips .pchip").count()
     notes.append(f"after TV refresh: {first} players at once, {now} three seconds later"); check("players still there", now == N)
-    press("يلا نبدأ"); play_round("r3")
-    press("اللي بعده"); tv.locator("text=ثلاث جولات ثانية").wait_for(timeout=10000); shot(tv, "13_winner")
+    press("ابدأوا اللعب"); play_round("r3")
+    press("كمّلوا"); tv.locator("text=٣ جولات ثانية").wait_for(timeout=10000); shot(tv, "13_winner")
     # removed player's phone says so
     g = phones[1]; tv.click("#peopleBtn"); tv.locator(f"#people [data-kick='{uids['p1']}']").click(); g.locator("text=طلّعك").wait_for(timeout=8000)
     if REAL:                                      # leave nothing behind in the project

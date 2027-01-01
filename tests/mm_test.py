@@ -27,8 +27,8 @@ with sync_playwright() as p:
     tv = page(BASE + ("index.html" if MODE == "plain" or REAL else "index.html?local=1"), 1920, 1080)
     tv.evaluate("localStorage.clear()"); tv.reload()
     def press(text): tv.locator("#screen .act button", has_text=text).first.click(timeout=15000)
-    press("لوحة المملكة")
-    press("بدون جوالات" if MODE == "plain" else "بالجوالات")
+    press("العبوا لوحة المملكة")
+    press("العبوا بدون جوالات" if MODE == "plain" else "العبوا بالجوالات")
     press("القصيرة" if False else ("سهرة قصيرة" if LEN == "short" else "سهرة كاملة"))
     phones = []
     if MODE == "plain":
@@ -38,7 +38,7 @@ with sync_playwright() as p:
         for i in range(N):
             g = page(f"{BASE}play.html?{LOCAL}r={code}&u=p{i}", *[(390, 844), (360, 740), (375, 667)][i % 3])
             g.locator("#join").wait_for(); g.fill("[data-name='0']", NAMES[i]); g.click(f"[data-hero='0.{i % 8}']"); g.click("#join"); g.locator("#help").wait_for(); phones.append(g)
-        tv.wait_for_timeout(500); press("يلا نبدأ"); press("فرقتين" if MODE == "teams" else "كل واحد لحاله")
+        tv.wait_for_timeout(500); press("ابدأوا اللعب"); press("فريقين" if MODE == "teams" else "كل لاعب لحاله")
         if MODE == "teams": press("يلا")
     start, last, stuck, shots = time.time(), "", time.time(), 0
     def shot(g, name):
@@ -50,7 +50,7 @@ with sync_playwright() as p:
         key = st["h"][:24]
         if st["h"] != last:
             last, stuck = st["h"], time.time()
-            if st["h"].startswith("حدث الجولة"): events.append(st["h"].split(" | ")[1])
+            if st["h"].startswith("لعبة الجولة"): events.append(st["h"].split(" | ")[1])
             kind = "".join(ch for ch in key if not ch.isdigit() and ch not in "٠١٢٣٤٥٦٧٨٩")[:14]
             if kind not in seen and shots < 60:
                 seen.add(kind); shots += 1; tv.wait_for_timeout(650); shot(tv, f"{shots:02d}_tv")
@@ -59,7 +59,7 @@ with sync_playwright() as p:
         if time.time() - stuck > 100: errs.append("stuck on: " + st["h"] + str(st["b"])); shot(tv, "stuck"); break
         buttons = st["b"]
         if "سهرة ثانية" in buttons: done = True; shot(tv, "99_end"); break
-        usable = [t for t in buttons if t not in ("كمّلوا بدونهم", "الرئيسية", "تخطّي المشهد")]
+        usable = [t for t in buttons if t not in ("كمّلوا بدونهم", "ارجعوا للبداية", "تخطّوا المشهد")]
         if usable and time.time() - stuck > .6:
             pick = usable[0]
             if len(usable) > 1 and usable[0] != "يلا": pick = random.choice(usable[:-1] if len(usable) > 3 else usable)
@@ -73,6 +73,7 @@ with sync_playwright() as p:
                 if g.locator("#send").count() and g.locator("#amt").count():
                     for _ in range(random.randint(0, 2)): g.click("[data-d='50']", timeout=500)
                     g.click("#send" if random.random() < .8 else "#pass", timeout=500); continue
+                if "waitnames" not in seen and g.locator("#main p", has_text="ننتظر").count(): seen.add("waitnames"); shot(g, "phone_waiting"); print("phone waiting:", g.locator("#main").inner_text().replace("\n", " / "))
                 v = g.locator("#main [data-v]")
                 if v.count():
                     if i == 0 and v.first.get_attribute("class").find("opt") >= 0 and "menu" not in seen: seen.add("menu"); shot(g, "phone_menu")
