@@ -23,7 +23,7 @@ out = ["""<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta n
 .q{background:#241a52;border-radius:12px;padding:10px 14px;margin:8px 0;display:flex;gap:12px}.q>div{flex:1}.lv{font-weight:700;color:#ffc933;min-width:38px}.a{color:#6ee7a0}.w{opacity:.85}
 a{color:#8fd3ff;font-size:13px}img{width:130px;height:100px;object-fit:cover;border-radius:10px}summary{cursor:pointer;font-size:24px;color:#ffc933;margin:14px 0}
 table{border-collapse:collapse;width:100%;font-size:15px;margin-bottom:10px}td,th{border:1px solid #4b3a99;padding:5px;vertical-align:top}.why{direction:ltr;text-align:left;font-size:13px;opacity:.8}</style>"""]
-out.append(f'<h1>التعديلات على أول ٥ فئات</h1><p class="en"><b>Of the first 200:</b> {count["moved"]} moved to another level, {touched_rewrite} rewritten, {count["deleted"]} deleted (a question can be both moved and rewritten). <b>{count["added"]} new</b> ones replace the deleted. Still 40 per category, 8 per level.</p>')
+out.append(f'<h1>التعديلات على أول 5 فئات</h1><p class="en"><b>Of the first 200:</b> {count["moved"]} moved to another level, {touched_rewrite} rewritten, {count["deleted"]} deleted (a question can be both moved and rewritten). <b>{count["added"]} new</b> ones replace the deleted. Still 40 per category, 8 per level.</p>')
 out.append('<table class="en"><tr><th>Category</th><th>Moved</th><th>Rewritten</th><th>Deleted</th><th>New</th><th>Not a plain name question (of 40)</th></tr>')
 cats = list(dict.fromkeys(r["category"] for r in bank))
 for cat in cats:

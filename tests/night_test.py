@@ -30,7 +30,7 @@ STATE = """()=>{const s=document.querySelector('#screen'), m=s.querySelector('.m
   roster:!!document.querySelector('#roster'), picker:!!document.querySelector('.act.picker'), input:vis('#screen input').length,
   game:typeof G!=='undefined'&&G?G.id:'', round:S&&S.mm?S.mm.round:null, at:S&&S.live?S.at:null,
   over: m&&s.classList.contains('mm') ? Math.max(m.scrollHeight+(s.querySelector(':scope>.act')?.offsetHeight||0)-s.clientHeight, m.scrollWidth-s.clientWidth) : Math.max(s.scrollHeight-s.clientHeight, s.scrollWidth-s.clientWidth)}}"""
-AVOID = ("رجوع", "ارجعوا للبداية", "ارجعوا للبداية (السهرة محفوظة)", "تخطّوا المشهد", "تخطّوا الشرح", "السابق", "ما وصل؟ اعرضوه على الشاشة", "كروت ثانية", "كل الألعاب", "كمّلوا بدونهم", "زيدوا ١٠ ثواني", "تراجع", "بدون جواب", "شوفوا مثال")
+AVOID = ("إيه، ورّونا البطاقات", "رجوع", "ارجعوا للبداية", "ارجعوا للبداية (السهرة محفوظة)", "تخطّوا المشهد", "تخطّوا الشرح", "السابق", "ما وصل؟ اعرضوه على الشاشة", "كروت ثانية", "كل الألعاب", "كمّلوا بدونهم", "زيدوا 10 ثواني", "تراجع", "بدون جواب", "شوفوا مثال")
 with sync_playwright() as p:
     b = p.chromium.launch(); c = b.new_context()
     def page(url, w, h):
@@ -46,6 +46,9 @@ with sync_playwright() as p:
     if NIGHT == "events": press("قصيرة")
     if NIGHT.startswith("mm"): press("قصيرة" if NIGHT == "mm-short" else "كاملة")
     press("بالجوالات" if HOW == "phones" else "على الشاشة")
+    if HOW == "phones": press("لابتوب")
+    # the bot taps the TV itself, so keep its buttons even with a host phone connected (setup tests cover hiding them)
+    tv.add_style_tag(content="#screen#screen#screen .act button{display:inline-block!important; pointer-events:auto!important} #roster#roster#roster footer{display:flex!important}")
     tv.locator("#roster").wait_for()
     tv.click(f"#roster [data-fmt='{FMT}']")
     have = tv.evaluate("live().length")

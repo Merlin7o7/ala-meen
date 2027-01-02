@@ -121,7 +121,7 @@ with sync_playwright() as p:
     first = tv.locator("#chips .pchip").count(); tv.wait_for_timeout(3000); now = tv.locator("#chips .pchip").count()
     notes.append(f"after TV refresh: {first} players at once, {now} three seconds later"); check("players still there", now == N)
     press("ابدأوا اللعب"); play_round("r3")
-    press("كمّلوا"); tv.locator("text=٣ جولات ثانية").wait_for(timeout=10000); shot(tv, "13_winner")
+    press("كمّلوا"); tv.locator("text=3 جولات ثانية").wait_for(timeout=10000); shot(tv, "13_winner")
     # removed player's phone says so
     g = phones[1]; tv.click("#peopleBtn"); tv.locator(f"#people [data-kick='{uids['p1']}']").click(); g.locator("text=طلّعك").wait_for(timeout=8000)
     if REAL:                                      # leave nothing behind in the project

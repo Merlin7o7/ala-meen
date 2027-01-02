@@ -41,7 +41,7 @@ Same rectangle, same landmark art. Play runs from البداية leftwards, up, 
 
 ### B. مين طفّى موسم الرياض؟
 - **Start:** the golden دلّة that opens the season has vanished. Find دلال, find the thief.
-- **Rival:** **نشمي ٣٠٠٠**, a very polite smart assistant that believes coffee is "inefficient hospitality".
+- **Rival:** **نشمي 3000**, a very polite smart assistant that believes coffee is "inefficient hospitality".
 - **Twist:** power cut. One side of the board goes dark (hidden tiles), the metro runs free, and نشمي says one player has been helping him: the one who has blocked others most. Everyone votes on phones.
 - **Finale:** shut نشمي down by answering together, while each player secretly chooses: help the group, or grab the دلّة for themselves.
 - **Endings:** together (نشمي now makes the coffee), betrayal (the traitor gets one دلّة and نشمي crowns them "مدير الضيافة"; most دلال still wins), or total chaos (the whole majlis gets a printed apology).

@@ -32,7 +32,7 @@ with sync_playwright() as p:
     press("القصيرة" if False else ("سهرة قصيرة" if LEN == "short" else "سهرة كاملة"))
     phones = []
     if MODE == "plain":
-        tv.locator("#screen .act button", has_text="٤").first.click(); press("يلا")
+        tv.locator("#screen .act button", has_text="4").first.click(); press("يلا")
     else:
         tv.locator(".code").wait_for(); code = tv.locator(".code").inner_text()
         for i in range(N):
@@ -51,7 +51,7 @@ with sync_playwright() as p:
         if st["h"] != last:
             last, stuck = st["h"], time.time()
             if st["h"].startswith("لعبة الجولة"): events.append(st["h"].split(" | ")[1])
-            kind = "".join(ch for ch in key if not ch.isdigit() and ch not in "٠١٢٣٤٥٦٧٨٩")[:14]
+            kind = "".join(ch for ch in key if not ch.isdigit() and ch not in "0123456789")[:14]
             if kind not in seen and shots < 60:
                 seen.add(kind); shots += 1; tv.wait_for_timeout(650); shot(tv, f"{shots:02d}_tv")
         if st["over"] > 2: over.add((st["h"][:60], st["over"]))
